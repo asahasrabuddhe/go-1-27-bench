@@ -1,0 +1,2 @@
+leakfixture: inflight=1
+goroutineleak profile: total 0

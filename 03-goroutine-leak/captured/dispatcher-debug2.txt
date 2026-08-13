@@ -1,0 +1,17 @@
+goroutine 1 [running]:
+runtime/pprof.writeGoroutineStacks({0x100bd2350, 0x176d81938030})
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:816 +0x6c
+runtime/pprof.writeGoroutineLeak({0x100bd2350, 0x176d81938030}, 0x2)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:803 +0xe0
+runtime/pprof.(*Profile).WriteTo(0xee6b280?, {0x100bd2350?, 0x176d81938030?}, 0x0?)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:405 +0x144
+main.main()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakfixture/main.go:111 +0x3b0
+
+goroutine 7 [chan receive]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Dispatcher).Do(0x176d81962090, {{0x176d8194e108, 0x11}, {0x100ad0223, 0x3}, {0x100ad24ce, 0x11}})
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/dispatcher.go:96 +0x1f0
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.leakDispatcher.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/dispatcher.go:155 +0x90
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.leakDispatcher in goroutine 1
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/dispatcher.go:154 +0x90

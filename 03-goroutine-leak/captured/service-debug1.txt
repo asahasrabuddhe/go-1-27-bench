@@ -1,0 +1,7 @@
+goroutineleak profile: total 2
+1 @ 0x1009009d8 0x100891714 0x100891328 0x100ab08d8 0x100907d54
+#	0x100ab08d7	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func2+0x27	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:94
+
+1 @ 0x1009009d8 0x1008925a0 0x100892124 0x100ab0914 0x100907d54
+#	0x100ab0913	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func1+0x23	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:88
+

@@ -1,0 +1,6 @@
+leakfixture: inflight=0
+goroutineleak profile: total 1
+1 @ 0x1021d8fc8 0x102174280 0x102173dd4 0x102232380 0x1022332e0 0x1021df314
+#	0x10223237f	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Dispatcher).Do+0x1ef		/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/dispatcher.go:96
+#	0x1022332df	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.leakDispatcher.func1+0x8f	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/dispatcher.go:155
+

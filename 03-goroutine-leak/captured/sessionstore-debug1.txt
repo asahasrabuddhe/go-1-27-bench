@@ -1,0 +1,8 @@
+goroutineleak profile: total 1
+1 @ 0x1022f0fc8 0x1022d12f4 0x1022d12d5 0x1022f22d8 0x1022fc2c4 0x10234afc8 0x10234af75 0x10234af71 0x1022f7314
+#	0x1022f22d7	internal/sync.runtime_SemacquireMutex+0x27							/Users/ajitem/sdk/go1.27rc1/src/runtime/sema.go:95
+#	0x1022fc2c3	internal/sync.(*Mutex).lockSlow+0x173								/Users/ajitem/sdk/go1.27rc1/src/internal/sync/mutex.go:149
+#	0x10234afc7	internal/sync.(*Mutex).Lock+0x97								/Users/ajitem/sdk/go1.27rc1/src/internal/sync/mutex.go:70
+#	0x10234af74	sync.(*Mutex).Lock+0x44										/Users/ajitem/sdk/go1.27rc1/src/sync/mutex.go:46
+#	0x10234af70	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*SessionStore).reap+0x40	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/sessionstore.go:77
+

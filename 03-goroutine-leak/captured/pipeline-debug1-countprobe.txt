@@ -1,0 +1,6 @@
+leakfixture: count-before-profile=0
+goroutineleak profile: total 7
+7 @ 0x102358fc8 0x1022f33c4 0x1022f2fd8 0x1023b3470 0x10235f314
+#	0x1023b346f	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1+0x6f	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56
+
+leakfixture: count-after-profile=7

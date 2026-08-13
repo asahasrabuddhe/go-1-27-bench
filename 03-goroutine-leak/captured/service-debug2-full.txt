@@ -1,0 +1,93 @@
+goroutine 25 [running]:
+runtime/pprof.writeGoroutineStacks({0x100df0858, 0x283dd18384b0})
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:816 +0x6c
+runtime/pprof.writeGoroutineLeak({0x100df0858, 0x283dd18384b0}, 0x2)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:803 +0xe0
+runtime/pprof.(*Profile).WriteTo(0x100e39bd0?, {0x100df0858?, 0x283dd18384b0?}, 0xc?)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:405 +0x144
+net/http/pprof.handler.ServeHTTP({0x283dd16aa461, 0xd}, {0x100df28d8, 0x283dd18384b0}, 0x283dd1832280)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/pprof/pprof.go:272 +0x430
+net/http/pprof.Index({0x100df28d8?, 0x283dd18384b0?}, 0x283dd1739ac8?)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/pprof/pprof.go:391 +0xb0
+net/http.HandlerFunc.ServeHTTP(0x283dd17940c0?, {0x100df28d8?, 0x283dd18384b0?}, 0x100a74430?)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:2341 +0x38
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x100df28d8, 0x283dd18384b0}, 0x283dd1832280)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:2883 +0x194
+net/http.serverHandler.ServeHTTP({0x283dd1830200?}, {0x100df28d8?, 0x283dd18384b0?}, 0x1?)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:3385 +0xb0
+net/http.(*conn).serve(0x283dd17d4870, {0x100df2cd0, 0x283dd169f680})
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:2119 +0x53c
+created by net/http.(*Server).Serve in goroutine 9
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:3553 +0x47c
+
+goroutine 1 [chan receive]:
+main.main()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakservice/main.go:43 +0x210
+
+goroutine 7 [syscall]:
+os/signal.signal_recv()
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/sigqueue.go:149 +0x104
+os/signal.loop()
+	/Users/ajitem/sdk/go1.27rc1/src/os/signal/signal_unix.go:23 +0x1c
+created by os/signal.Notify.func2.1 in goroutine 1
+	/Users/ajitem/sdk/go1.27rc1/src/os/signal/signal.go:164 +0x28
+
+goroutine 8 [select]:
+os/signal.NotifyContext.func1()
+	/Users/ajitem/sdk/go1.27rc1/src/os/signal/signal.go:304 +0x74
+created by os/signal.NotifyContext in goroutine 1
+	/Users/ajitem/sdk/go1.27rc1/src/os/signal/signal.go:303 +0x144
+
+goroutine 9 [IO wait]:
+internal/poll.runtime_pollWait(0x10e276000, 0x72)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/netpoll.go:351 +0xa0
+internal/poll.(*pollDesc).wait(0x283dd17a6100?, 0x100940190?, 0x0)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_poll_runtime.go:84 +0x28
+internal/poll.(*pollDesc).waitRead(...)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0x283dd17a6100)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_unix.go:613 +0x210
+net.(*netFD).accept(0x283dd17a6100)
+	/Users/ajitem/sdk/go1.27rc1/src/net/fd_unix.go:149 +0x28
+net.(*TCPListener).accept(0x283dd1780380)
+	/Users/ajitem/sdk/go1.27rc1/src/net/tcpsock_posix.go:159 +0x24
+net.(*TCPListener).Accept(0x283dd1780380)
+	/Users/ajitem/sdk/go1.27rc1/src/net/tcpsock.go:387 +0x2c
+net/http.(*Server).Serve(0x283dd17aa120, {0x100df29f8, 0x283dd1780380})
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:3523 +0x33c
+net/http.(*Server).ListenAndServe(0x283dd17aa120)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:3434 +0x80
+main.main.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakservice/main.go:38 +0x140
+created by main.main in goroutine 1
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakservice/main.go:34 +0x1f8
+
+goroutine 21 [chan receive (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:88 +0x24
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak in goroutine 19
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:87 +0x74
+
+goroutine 22 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func2()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:94 +0x28
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak in goroutine 19
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/service/service.go:93 +0xd0
+
+goroutine 26 [IO wait]:
+internal/poll.runtime_pollWait(0x10e275e00, 0x72)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/netpoll.go:351 +0xa0
+internal/poll.(*pollDesc).wait(0x283dd1732100?, 0x283dd1830221?, 0x0)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_poll_runtime.go:84 +0x28
+internal/poll.(*pollDesc).waitRead(...)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0x283dd1732100, {0x283dd1830221, 0x1, 0x1})
+	/Users/ajitem/sdk/go1.27rc1/src/internal/poll/fd_unix.go:165 +0x22c
+net.(*netFD).Read(0x283dd1732100, {0x283dd1830221?, 0x100e39360?, 0x283dd1830154?})
+	/Users/ajitem/sdk/go1.27rc1/src/net/fd_posix.go:68 +0x28
+net.(*conn).Read(0x283dd1722028, {0x283dd1830221?, 0x0?, 0x0?})
+	/Users/ajitem/sdk/go1.27rc1/src/net/net.go:196 +0x34
+net/http.(*connReader).backgroundRead(0x283dd1830200)
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:727 +0x38
+created by net/http.(*connReader).startBackgroundRead in goroutine 25
+	/Users/ajitem/sdk/go1.27rc1/src/net/http/server.go:723 +0xc0

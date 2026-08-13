@@ -1,0 +1,23 @@
+goroutine 1 [running]:
+runtime/pprof.writeGoroutineStacks({0x1010f6350, 0x7343130b8030})
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:816 +0x6c
+runtime/pprof.writeGoroutineLeak({0x1010f6350, 0x7343130b8030}, 0x2)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:803 +0xe0
+runtime/pprof.(*Profile).WriteTo(0xee6b280?, {0x1010f6350?, 0x7343130b8030?}, 0x0?)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:405 +0x144
+main.main()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakfixture/main.go:111 +0x3b0
+
+goroutine 8 [sync.Mutex.Lock (leaked)]:
+internal/sync.runtime_SemacquireMutex(0x0?, 0x0?, 0x7343131076d8?)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/sema.go:95 +0x28
+internal/sync.(*Mutex).lockSlow(0x7343130fc080)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/sync/mutex.go:149 +0x174
+internal/sync.(*Mutex).Lock(...)
+	/Users/ajitem/sdk/go1.27rc1/src/internal/sync/mutex.go:70
+sync.(*Mutex).Lock(...)
+	/Users/ajitem/sdk/go1.27rc1/src/sync/mutex.go:46
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*SessionStore).reap(0x7343130fc080)
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/sessionstore.go:77 +0x98
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.NewSessionStore in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/sessionstore.go:38 +0xc4
