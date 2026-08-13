@@ -1,0 +1,7 @@
+# Build artefacts
+*.test
+*.prof
+*.out
+
+# Never ignore results; they are the evidence.
+!results/**
