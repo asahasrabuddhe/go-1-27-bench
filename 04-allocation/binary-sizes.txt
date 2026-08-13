@@ -1,0 +1,30 @@
+Part Two: binary size comparison
+=================================
+
+Program: 04-allocation/compare/cmd/sizeprog (a logfmt-style log aggregator,
+not hello-world; uses bufio, text/tabwriter, time, strconv, sort, fmt).
+Identical source, built three ways from inside 04-allocation/compare:
+
+  GOTOOLCHAIN=local go1.26.5 build -o sizeprog-126.5 ./cmd/sizeprog
+  GOTOOLCHAIN=local go1.27rc1 build -o sizeprog-127rc1 ./cmd/sizeprog
+  GOTOOLCHAIN=local GOEXPERIMENT=nosizespecializedmalloc go1.27rc1 build -o sizeprog-127rc1-nossm ./cmd/sizeprog
+
+Measured on darwin/arm64 (see ENVIRONMENT.md), 2026-08-13, via
+`stat -f%z <binary>`. Rebuilt twice; both runs produced byte-identical
+sizes, so these are reported as exact figures (binary size is
+deterministic, unlike ns/op timings, which this repository does not
+record during Phase A).
+
+  sizeprog-126.5          2633874 bytes
+  sizeprog-127rc1         2586866 bytes
+  sizeprog-127rc1-nossm   2535506 bytes
+
+Deltas:
+  go1.27rc1 vs go1.26.5:            -47008 bytes (-1.78%)
+  go1.27rc1-nossm vs go1.27rc1:     -51360 bytes (-1.99%)
+  go1.27rc1-nossm vs go1.26.5:      -98368 bytes (-3.74%)
+
+These deltas are link-time artefacts of runtime/compiler changes between
+1.26 and 1.27 (and of disabling SizeSpecializedMalloc's extra code paths),
+not a claim about allocation performance. See NOTES.md for what this
+number does and does not license the post to say.
