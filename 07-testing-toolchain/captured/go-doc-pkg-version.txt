@@ -1,0 +1,33 @@
+$ GOTOOLCHAIN=local go1.27rc1 doc golang.org/x/sync/errgroup@v0.20.0
+package errgroup // import "golang.org/x/sync/errgroup"
+
+Package errgroup provides synchronization, error propagation, and Context
+cancellation for groups of goroutines working on subtasks of a common task.
+
+errgroup.Group is related to sync.WaitGroup but adds handling of tasks returning
+errors.
+
+type Group struct{ ... }
+    func WithContext(ctx context.Context) (*Group, context.Context)
+
+Exit code: 0
+
+---
+
+Finding: go doc pkg@version is not servable purely from the local module
+cache, even when the requested version's zip and go.mod are already
+downloaded. With GOPROXY=off:
+
+$ GOPROXY=off GOTOOLCHAIN=local go1.27rc1 doc golang.org/x/sync/errgroup@v0.20.0
+doc: golang.org/x/sync/errgroup@v0.20.0: loading deprecation for golang.org/x/sync: module lookup disabled by GOPROXY=off
+
+Exit code: 1
+
+The @version form has to check the module's deprecation status (the notice
+shown by "go list -m -u" when a module has been marked deprecated in its
+go.mod via a "// Deprecated:" comment on the module directive), and that
+check goes to the proxy regardless of what is already cached locally. A
+version already sitting in GOMODCACHE is not enough to run "go doc pkg@version"
+offline; a plain "go doc pkg" (no version, using whatever the current module
+already requires) does not have this problem, since it never has a
+deprecation notice to fetch that is not already resolved by the module graph.
