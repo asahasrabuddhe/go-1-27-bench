@@ -1,0 +1,27 @@
+diff current/go.mod tidy/go.mod
+--- current/go.mod
++++ tidy/go.mod
+@@ -2,12 +2,7 @@
+ 
+ go 1.27
+ 
+-require golang.org/x/text v0.33.0
+-
+ require (
+ 	golang.org/x/sync v0.19.0
++	golang.org/x/text v0.33.0
+ )
+-
+-// Stale: nothing in this module imports x/crypto any more, but the
+-// requirement was never removed by hand. go mod tidy should drop it.
+-require golang.org/x/crypto v0.47.0 // indirect
+
+diff current/go.sum tidy/go.sum
+--- current/go.sum
++++ tidy/go.sum
+@@ -0,0 +1,4 @@
++golang.org/x/sync v0.19.0 h1:vV+1eWNmZ5geRlYjzm2adRgW2/mcpevXNg50YZtPCE4=
++golang.org/x/sync v0.19.0/go.mod h1:9KTHXmSnoGruLpwFjVSX0lNNA75CykiMECbovNTZqGI=
++golang.org/x/text v0.33.0 h1:B3njUFyqtHDUI5jMn1YIr5B0IE2U0qck04r6d4KPAxE=
++golang.org/x/text v0.33.0/go.mod h1:LuMebE6+rBincTi9+xWTY8TztLzKHc/9C1uBCG27+q8=
+

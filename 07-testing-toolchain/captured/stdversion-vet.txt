@@ -1,0 +1,18 @@
+$ cd 07-testing-toolchain/stdversion/toonew
+$ GOTOOLCHAIN=local go1.27rc1 vet ./...
+main.go:26:16: slices.Concat requires go1.22 or later (module is go1.21)
+
+Exit code: 1
+
+---
+
+Finding, not in the release notes: stdversion silently skips modules whose
+go.mod declares go 1.20 or lower. The same file with "go 1.20" instead of
+"go 1.21" in go.mod produces no diagnostic at all and `go vet ./...` exits 0,
+even though slices.Concat is exactly as unavailable at language version 1.20
+as it is at 1.21. This is documented in the analyzer's own source
+(golang.org/x/tools/go/analysis/passes/stdversion/stdversion.go, function
+run): "Don't report diagnostics for modules marked before go1.21, since at
+that time the go directive wasn't clearly specified as a toolchain
+requirement." A module below go1.21 gets no stdversion coverage whatsoever in
+go1.27rc1, not a weaker check, none.
