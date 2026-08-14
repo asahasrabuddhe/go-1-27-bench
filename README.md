@@ -61,6 +61,25 @@ go.mod language version. That was verified rather than assumed.
 `GOTOOLCHAIN=local` is exported from the Makefile so that a version mismatch
 fails rather than quietly fetching another toolchain and reporting its numbers.
 
+## A harmless warning you will see
+
+Any command using the `./...` pattern from the repo root (`go build ./...`,
+`go list ./...`, `go test ./...`) prints this before doing anything else:
+
+```
+go: downloading go1.27.0 (darwin/arm64)
+go: download go1.27.0 for darwin/arm64: toolchain not available
+```
+
+This is `go1.27rc1` comparing itself against the `go 1.27` directive in the
+root `go.mod`: an rc sorts as older than the final release it precedes, so the
+toolchain resolver decides it needs `go1.27.0` and tries to fetch it, before
+`GOTOOLCHAIN=local` (set by the Makefile) stops it and the build proceeds with
+the local rc toolchain anyway. It only appears on the whole-tree pattern,
+never on a single package, and it does not affect the exit code or the
+result. Confirmed by clearing the build cache and rebuilding: the message is
+tied to walking the full module tree, not to anything stale.
+
 ## Running everything
 
 ```bash
