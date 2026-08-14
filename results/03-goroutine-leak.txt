@@ -1,0 +1,68 @@
+?   	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/cmd/leakfixture	[no test files]
+?   	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/cmd/leakservice	[no test files]
+=== RUN   TestGoroutineLeakProfileDetects
+=== RUN   TestGoroutineLeakProfileDetects/pipeline
+=== PAUSE TestGoroutineLeakProfileDetects/pipeline
+=== RUN   TestGoroutineLeakProfileDetects/sessionstore
+=== PAUSE TestGoroutineLeakProfileDetects/sessionstore
+=== RUN   TestGoroutineLeakProfileDetects/dispatcher-deregistered
+=== PAUSE TestGoroutineLeakProfileDetects/dispatcher-deregistered
+=== CONT  TestGoroutineLeakProfileDetects/pipeline
+=== CONT  TestGoroutineLeakProfileDetects/dispatcher-deregistered
+=== CONT  TestGoroutineLeakProfileDetects/sessionstore
+--- PASS: TestGoroutineLeakProfileDetects (0.00s)
+    --- PASS: TestGoroutineLeakProfileDetects/sessionstore (1.14s)
+    --- PASS: TestGoroutineLeakProfileDetects/pipeline (1.14s)
+    --- PASS: TestGoroutineLeakProfileDetects/dispatcher-deregistered (1.14s)
+=== RUN   TestGoroutineLeakProfileBlindSpot
+=== PAUSE TestGoroutineLeakProfileBlindSpot
+=== RUN   TestDispatcherReachabilityIsTheOnlyDifference
+=== RUN   TestDispatcherReachabilityIsTheOnlyDifference/dispatcher
+=== PAUSE TestDispatcherReachabilityIsTheOnlyDifference/dispatcher
+=== RUN   TestDispatcherReachabilityIsTheOnlyDifference/dispatcher-deregistered
+=== PAUSE TestDispatcherReachabilityIsTheOnlyDifference/dispatcher-deregistered
+=== CONT  TestDispatcherReachabilityIsTheOnlyDifference/dispatcher
+=== CONT  TestDispatcherReachabilityIsTheOnlyDifference/dispatcher-deregistered
+--- PASS: TestDispatcherReachabilityIsTheOnlyDifference (0.00s)
+    --- PASS: TestDispatcherReachabilityIsTheOnlyDifference/dispatcher (0.26s)
+    --- PASS: TestDispatcherReachabilityIsTheOnlyDifference/dispatcher-deregistered (0.26s)
+=== RUN   TestGoroutineLeakProfileCounts
+=== RUN   TestGoroutineLeakProfileCounts/pipeline
+=== PAUSE TestGoroutineLeakProfileCounts/pipeline
+=== RUN   TestGoroutineLeakProfileCounts/sessionstore
+=== PAUSE TestGoroutineLeakProfileCounts/sessionstore
+=== RUN   TestGoroutineLeakProfileCounts/dispatcher
+=== PAUSE TestGoroutineLeakProfileCounts/dispatcher
+=== RUN   TestGoroutineLeakProfileCounts/dispatcher-deregistered
+=== PAUSE TestGoroutineLeakProfileCounts/dispatcher-deregistered
+=== CONT  TestGoroutineLeakProfileCounts/pipeline
+=== CONT  TestGoroutineLeakProfileCounts/dispatcher
+=== CONT  TestGoroutineLeakProfileCounts/dispatcher-deregistered
+=== CONT  TestGoroutineLeakProfileCounts/sessionstore
+--- PASS: TestGoroutineLeakProfileCounts (0.00s)
+    --- PASS: TestGoroutineLeakProfileCounts/pipeline (0.26s)
+    --- PASS: TestGoroutineLeakProfileCounts/sessionstore (0.26s)
+    --- PASS: TestGoroutineLeakProfileCounts/dispatcher (0.26s)
+    --- PASS: TestGoroutineLeakProfileCounts/dispatcher-deregistered (0.26s)
+=== RUN   TestProfileCountIsStaleUntilTheProfileIsWritten
+=== PAUSE TestProfileCountIsStaleUntilTheProfileIsWritten
+=== CONT  TestGoroutineLeakProfileBlindSpot
+=== CONT  TestProfileCountIsStaleUntilTheProfileIsWritten
+--- PASS: TestGoroutineLeakProfileBlindSpot (0.26s)
+--- PASS: TestProfileCountIsStaleUntilTheProfileIsWritten (0.26s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks	2.405s
+=== RUN   TestPprofRoutes
+=== RUN   TestPprofRoutes/index_lists_the_new_profile
+=== RUN   TestPprofRoutes/text_rendering_carries_the_profile_header
+=== RUN   TestPprofRoutes/stack_rendering_looks_like_a_panic_dump
+=== RUN   TestPprofRoutes/application_route_still_works
+--- PASS: TestPprofRoutes (0.00s)
+    --- PASS: TestPprofRoutes/index_lists_the_new_profile (0.00s)
+    --- PASS: TestPprofRoutes/text_rendering_carries_the_profile_header (0.00s)
+    --- PASS: TestPprofRoutes/stack_rendering_looks_like_a_panic_dump (0.00s)
+    --- PASS: TestPprofRoutes/application_route_still_works (0.00s)
+=== RUN   TestPprofReportsSeededLeak
+--- PASS: TestPprofReportsSeededLeak (0.21s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service	0.892s

@@ -1,0 +1,60 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+                                  │   go1.26.5   │              go1.27rc1              │
+                                  │    sec/op    │   sec/op     vs base                │
+Marshal/status_flat-14               230.4n ± 2%   369.9n ± 2%  +60.55% (p=0.000 n=10)
+Marshal/config_nested-14             2.980µ ± 2%   4.922µ ± 2%  +65.17% (p=0.000 n=10)
+Marshal/logbatch_array-14            142.8µ ± 1%   193.0µ ± 2%  +35.17% (p=0.000 n=10)
+UnmarshalStruct/status_flat-14      1293.5n ± 1%   585.8n ± 2%  -54.72% (p=0.000 n=10)
+UnmarshalStruct/config_nested-14    18.352µ ± 1%   9.294µ ± 1%  -49.36% (p=0.000 n=10)
+UnmarshalStruct/logbatch_array-14    776.5µ ± 1%   373.7µ ± 1%  -51.88% (p=0.000 n=10)
+UnmarshalAny/status_flat-14          1.406µ ± 0%   1.537µ ± 1%   +9.32% (p=0.000 n=10)
+UnmarshalAny/config_nested-14        17.81µ ± 1%   23.53µ ± 1%  +32.12% (p=0.000 n=10)
+UnmarshalAny/logbatch_array-14       874.7µ ± 1%   966.4µ ± 1%  +10.48% (p=0.000 n=10)
+EncoderStream/logbatch_array-14      1.132m ± 2%   1.497m ± 1%  +32.23% (p=0.000 n=10)
+DecoderStream/logbatch_array-14      6.474m ± 1%   3.838m ± 1%  -40.71% (p=0.000 n=10)
+geomean                              38.68µ        36.29µ        -6.20%
+
+                                  │   go1.26.5   │              go1.27rc1               │
+                                  │     B/op     │     B/op      vs base                │
+Marshal/status_flat-14                240.0 ± 0%     352.0 ± 0%  +46.67% (p=0.000 n=10)
+Marshal/config_nested-14            3.048Ki ± 0%   2.956Ki ± 0%   -3.01% (p=0.000 n=10)
+Marshal/logbatch_array-14           144.1Ki ± 0%   144.2Ki ± 0%   +0.04% (p=0.000 n=10)
+UnmarshalStruct/status_flat-14        440.0 ± 0%     112.0 ± 0%  -74.55% (p=0.000 n=10)
+UnmarshalStruct/config_nested-14    5.156Ki ± 0%   3.494Ki ± 0%  -32.23% (p=0.000 n=10)
+UnmarshalStruct/logbatch_array-14   239.7Ki ± 0%   221.5Ki ± 0%   -7.60% (p=0.000 n=10)
+UnmarshalAny/status_flat-14         1.422Ki ± 0%   1.195Ki ± 0%  -15.93% (p=0.000 n=10)
+UnmarshalAny/config_nested-14       19.39Ki ± 0%   20.66Ki ± 0%   +6.56% (p=0.000 n=10)
+UnmarshalAny/logbatch_array-14      696.7Ki ± 0%   719.2Ki ± 0%   +3.23% (p=0.000 n=10)
+EncoderStream/logbatch_array-14      1019.5 ± 1%    1902.5 ± 0%  +86.61% (p=0.000 n=10)
+DecoderStream/logbatch_array-14     2.369Mi ± 0%   2.233Mi ± 0%   -5.75% (p=0.000 n=10)
+geomean                             13.42Ki        12.25Ki        -8.67%
+
+                                  │  go1.26.5   │              go1.27rc1               │
+                                  │  allocs/op  │  allocs/op   vs base                 │
+Marshal/status_flat-14               1.000 ± 0%    2.000 ± 0%  +100.00% (p=0.000 n=10)
+Marshal/config_nested-14             15.00 ± 0%    12.00 ± 0%   -20.00% (p=0.000 n=10)
+Marshal/logbatch_array-14            1.000 ± 0%    2.000 ± 0%  +100.00% (p=0.000 n=10)
+UnmarshalStruct/status_flat-14      10.000 ± 0%    1.000 ± 0%   -90.00% (p=0.000 n=10)
+UnmarshalStruct/config_nested-14    133.00 ± 0%    60.00 ± 0%   -54.89% (p=0.000 n=10)
+UnmarshalStruct/logbatch_array-14   3.604k ± 0%   2.213k ± 0%   -38.60% (p=0.000 n=10)
+UnmarshalAny/status_flat-14          33.00 ± 0%    27.00 ± 0%   -18.18% (p=0.000 n=10)
+UnmarshalAny/config_nested-14        437.0 ± 0%    516.0 ± 0%   +18.08% (p=0.000 n=10)
+UnmarshalAny/logbatch_array-14      17.94k ± 0%   17.13k ± 0%    -4.55% (p=0.000 n=10)
+EncoderStream/logbatch_array-14      8.000 ± 0%   16.000 ± 0%  +100.00% (p=0.000 n=10)
+DecoderStream/logbatch_array-14     28.80k ± 0%   17.74k ± 0%   -38.41% (p=0.000 n=10)
+geomean                              92.59         75.15        -18.84%
+
+                                  │   go1.26.5   │               go1.27rc1               │
+                                  │     B/s      │     B/s       vs base                 │
+UnmarshalStruct/status_flat-14      168.1Mi ± 1%   371.2Mi ± 2%  +120.81% (p=0.000 n=10)
+UnmarshalStruct/config_nested-14    137.6Mi ± 1%   271.6Mi ± 1%   +97.47% (p=0.000 n=10)
+UnmarshalStruct/logbatch_array-14   173.9Mi ± 1%   361.3Mi ± 1%  +107.80% (p=0.000 n=10)
+UnmarshalAny/status_flat-14         154.7Mi ± 1%   141.5Mi ± 1%    -8.54% (p=0.000 n=10)
+UnmarshalAny/config_nested-14       141.7Mi ± 1%   107.3Mi ± 1%   -24.31% (p=0.000 n=10)
+UnmarshalAny/logbatch_array-14      154.4Mi ± 1%   139.7Mi ± 1%    -9.49% (p=0.000 n=10)
+EncoderStream/logbatch_array-14     954.1Mi ± 2%   721.5Mi ± 1%   -24.38% (p=0.000 n=10)
+DecoderStream/logbatch_array-14     166.9Mi ± 1%   281.4Mi ± 1%   +68.66% (p=0.000 n=10)
+geomean                             195.9Mi        250.9Mi        +28.08%

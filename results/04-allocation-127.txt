@@ -1,0 +1,320 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	240941800	         4.883 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	226605802	         5.322 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	205353273	         5.813 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	192487364	         6.233 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	164482118	         7.285 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	145026541	         8.376 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	125530233	         9.455 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	94513922	        12.67 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	41150851	        47.50 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	54762847	        22.39 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	35236555	        53.88 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20348611	        58.86 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        11.81 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	98422168	        12.31 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	91542781	        12.95 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	88885873	        13.25 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	82321701	        14.26 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	80321504	        15.02 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	73690836	        16.26 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	59773234	        20.04 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	35588550	        35.51 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	39604015	        29.19 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	29603618	        39.79 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	26380027	        42.51 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.864s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.528s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	240916969	         4.713 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	224642659	         5.364 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	204776744	         5.851 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	191595974	         6.268 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	163652728	         7.304 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	144582369	         8.258 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	126606856	         9.409 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	95702044	        12.53 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	43670571	        47.93 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	50795978	        22.64 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	35575274	        51.52 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20724314	        58.24 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	99719538	        11.91 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	98735631	        12.50 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	90878686	        12.96 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	92321604	        13.30 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	83574427	        14.26 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	78035030	        14.97 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	71419890	        16.10 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	60944254	        20.08 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	33698437	        35.30 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41501071	        28.97 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	31782360	        39.92 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	27450793	        42.64 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.630s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.262s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	225463344	         5.124 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	224944167	         5.313 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	207678883	         5.795 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	192186124	         6.300 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	162311559	         7.248 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	144731763	         8.246 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	127935770	         9.383 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	93027459	        12.81 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	40889632	        46.95 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	53169195	        22.97 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	24378805	        53.62 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20177716	        58.01 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        11.74 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	96529630	        12.30 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	93141183	        12.92 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	92657238	        13.33 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	87237304	        14.06 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	81271904	        14.91 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74035606	        16.06 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	59552240	        20.16 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	33900938	        35.14 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41567557	        28.92 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	32702262	        37.10 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	27708026	        40.78 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	34.982s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.270s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	235597699	         4.941 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	223487703	         5.374 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	204671047	         5.875 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	191374828	         6.278 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	162677922	         7.354 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	143181566	         8.324 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	126723265	         9.453 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	91216892	        12.78 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	40179130	        48.37 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	52468857	        22.78 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	30836899	        54.11 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20684736	        61.04 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	99861300	        11.85 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	97003010	        12.33 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	93227112	        12.98 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	91871598	        13.31 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	82180522	        14.36 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	78444189	        15.18 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74860024	        16.32 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	60470788	        20.08 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	31950405	        35.67 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	40967341	        29.24 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	31392724	        40.24 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	26361217	        43.49 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.712s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.533s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	232603705	         5.004 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	222070627	         5.412 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	203711134	         5.901 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	190852922	         6.266 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	164037088	         7.313 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	145073258	         8.259 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	127492065	         9.383 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	95558518	        12.74 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	35845996	        49.25 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	53585481	        22.58 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	38457531	        53.08 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20694843	        59.14 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	98972467	        12.00 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	95341509	        12.38 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	90035730	        13.03 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	92277814	        13.33 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	84204126	        14.35 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	78821616	        15.20 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	75985435	        16.20 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	59718204	        20.07 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	32061093	        37.63 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41025171	        29.15 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	29758582	        40.80 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	23342310	        50.79 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.675s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.294s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	260545699	         4.496 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	220499703	         5.425 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	203484530	         5.853 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	193696627	         6.209 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	164931355	         7.209 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	145953639	         8.280 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	128612572	         9.385 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	95293243	        12.43 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	43179639	        47.11 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	53403549	        23.50 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	23432942	        55.43 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20686519	        58.86 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        11.55 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	98414097	        12.27 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	93990482	        12.88 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	90081636	        13.20 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	84299758	        14.13 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	78081368	        14.90 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	73706296	        16.05 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	61365639	        19.79 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	35728773	        34.87 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41187927	        29.36 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	27103024	        39.74 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	28442870	        42.98 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.011s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.232s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	246699895	         4.596 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	221310222	         5.448 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	205761919	         5.855 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	191549793	         6.251 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	164390757	         7.313 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	144346879	         8.296 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	128530350	         9.384 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	91950204	        12.68 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	40377415	        47.51 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	53569634	        22.58 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	33046016	        52.32 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20638074	        58.91 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        11.89 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	96276628	        12.39 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	92991118	        12.92 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	89012516	        13.38 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	82177472	        14.20 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	79160022	        15.02 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74886499	        16.19 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	60806316	        19.95 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	35192851	        36.78 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	40912867	        30.04 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	27825630	        41.79 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	28211646	        45.61 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.807s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.416s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	249482150	         4.640 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	220069160	         5.425 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	204426936	         5.880 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	189658776	         6.325 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	163705873	         7.365 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	143032114	         8.337 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	126381613	         9.450 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	89650083	        12.67 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	28049780	        49.99 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	51643260	        24.11 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	35014814	        49.13 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20633505	        58.78 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        12.08 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	96463347	        12.41 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	91650277	        13.05 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	89524124	        13.31 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	81787046	        14.45 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	74778388	        15.28 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74143869	        16.26 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	60348133	        20.16 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	34760442	        35.96 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	39313488	        29.27 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	29608305	        40.78 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	28241080	        43.91 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	34.919s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.223s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	257218965	         4.592 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	222784254	         5.398 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	204601428	         5.779 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	192438656	         6.214 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	165697708	         7.252 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	145371624	         8.249 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	128942788	         9.269 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	91856064	        12.76 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	40170220	        48.56 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	53554494	        22.64 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	31212541	        54.65 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20466697	        58.70 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	100000000	        11.58 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	99121329	        12.26 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	93449450	        12.88 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	92893334	        13.29 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	81985647	        14.21 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	78582028	        14.95 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74586278	        16.17 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	59919482	        20.26 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	34938565	        36.39 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41626557	        28.81 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	29650494	        40.35 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	29116142	        42.44 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.422s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.222s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare
+cpu: Apple M4 Pro
+BenchmarkAllocSweep/8B-14         	231808915	         5.035 ns/op	       8 B/op	       1 allocs/op
+BenchmarkAllocSweep/16B-14        	219753772	         5.471 ns/op	      16 B/op	       1 allocs/op
+BenchmarkAllocSweep/24B-14        	203724003	         5.886 ns/op	      24 B/op	       1 allocs/op
+BenchmarkAllocSweep/32B-14        	186574934	         6.377 ns/op	      32 B/op	       1 allocs/op
+BenchmarkAllocSweep/48B-14        	161428200	         7.447 ns/op	      48 B/op	       1 allocs/op
+BenchmarkAllocSweep/64B-14        	142463290	         8.312 ns/op	      64 B/op	       1 allocs/op
+BenchmarkAllocSweep/80B-14        	128251110	         9.619 ns/op	      80 B/op	       1 allocs/op
+BenchmarkAllocSweep/96B-14        	91398682	        12.74 ns/op	      96 B/op	       1 allocs/op
+BenchmarkAllocSweep/128B-14       	40323652	        49.17 ns/op	     128 B/op	       1 allocs/op
+BenchmarkAllocSweep/160B-14       	51093272	        22.54 ns/op	     160 B/op	       1 allocs/op
+BenchmarkAllocSweep/192B-14       	33307618	        53.68 ns/op	     192 B/op	       1 allocs/op
+BenchmarkAllocSweep/256B-14       	20127895	        59.35 ns/op	     256 B/op	       1 allocs/op
+BenchmarkDecodeMessageSweep/8B-14 	99280218	        12.15 ns/op	      56 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/16B-14         	99314802	        12.33 ns/op	      64 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/24B-14         	92947003	        12.90 ns/op	      72 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/32B-14         	91434088	        13.27 ns/op	      80 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/48B-14         	85478712	        14.23 ns/op	      96 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/64B-14         	79467345	        15.07 ns/op	     112 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/80B-14         	74611594	        16.15 ns/op	     128 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/96B-14         	59063596	        20.06 ns/op	     144 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/128B-14        	34978197	        34.80 ns/op	     176 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/160B-14        	41083227	        29.09 ns/op	     208 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/192B-14        	27025630	        39.89 ns/op	     240 B/op	       2 allocs/op
+BenchmarkDecodeMessageSweep/256B-14        	28496906	        42.85 ns/op	     304 B/op	       2 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare	35.780s
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/04-allocation/compare/cmd/sizeprog	0.554s

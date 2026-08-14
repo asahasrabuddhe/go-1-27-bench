@@ -1,0 +1,226 @@
+=== RUN   TestFieldRulesRunEveryContext
+=== PAUSE TestFieldRulesRunEveryContext
+=== RUN   TestNamedStringTypeInference
+=== PAUSE TestNamedStringTypeInference
+=== RUN   TestValidateForm
+=== PAUSE TestValidateForm
+=== RUN   TestRulePipelineOverChannel
+=== PAUSE TestRulePipelineOverChannel
+=== RUN   TestAppendNeedsExplicitInstantiation
+=== PAUSE TestAppendNeedsExplicitInstantiation
+=== RUN   TestErrorMessagesNameTheField
+=== PAUSE TestErrorMessagesNameTheField
+=== RUN   TestStoreAddAndGet
+=== PAUSE TestStoreAddAndGet
+=== RUN   TestStoreAddRejectsDuplicateKey
+=== PAUSE TestStoreAddRejectsDuplicateKey
+=== RUN   TestProjectMethodMatchesFunction
+=== PAUSE TestProjectMethodMatchesFunction
+=== RUN   TestProjectChangesElementType
+=== PAUSE TestProjectChangesElementType
+=== RUN   TestGroupByMethodMatchesFunction
+=== PAUSE TestGroupByMethodMatchesFunction
+=== RUN   TestGroupByNonStringKey
+=== PAUSE TestGroupByNonStringKey
+=== RUN   TestFoldMethodMatchesFunction
+=== PAUSE TestFoldMethodMatchesFunction
+=== RUN   TestQueryChaining
+=== PAUSE TestQueryChaining
+=== RUN   TestGenericMethodsAreNotInTheRuntimeMethodSet
+=== PAUSE TestGenericMethodsAreNotInTheRuntimeMethodSet
+=== RUN   TestGenericMethodValueAndExpression
+=== PAUSE TestGenericMethodValueAndExpression
+=== RUN   TestInterfaceMethodCannotDeclareTypeParameters
+=== PAUSE TestInterfaceMethodCannotDeclareTypeParameters
+=== RUN   TestAppendArgumentDoesNotInfer
+=== PAUSE TestAppendArgumentDoesNotInfer
+=== RUN   TestAssignmentContextStillInfers
+=== PAUSE TestAssignmentContextStillInfers
+=== RUN   TestDelayIsBoundedByPolicy
+=== RUN   TestDelayIsBoundedByPolicy/first_attempt_uses_base
+=== RUN   TestDelayIsBoundedByPolicy/second_attempt_doubles
+=== RUN   TestDelayIsBoundedByPolicy/third_attempt_doubles_again
+=== RUN   TestDelayIsBoundedByPolicy/fourth_attempt_doubles_again
+=== RUN   TestDelayIsBoundedByPolicy/growth_stops_at_max
+=== RUN   TestDelayIsBoundedByPolicy/far_past_max_stays_capped
+--- PASS: TestDelayIsBoundedByPolicy (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/first_attempt_uses_base (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/second_attempt_doubles (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/third_attempt_doubles_again (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/fourth_attempt_doubles_again (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/growth_stops_at_max (0.00s)
+    --- PASS: TestDelayIsBoundedByPolicy/far_past_max_stays_capped (0.00s)
+=== RUN   TestDelayIsReproducibleFromItsOwnSource
+--- PASS: TestDelayIsReproducibleFromItsOwnSource (0.00s)
+=== RUN   TestDelayDiffersAcrossSeeds
+--- PASS: TestDelayDiffersAcrossSeeds (0.00s)
+=== RUN   TestSampleIndexInfersInt
+=== RUN   TestSampleIndexInfersInt/single_element
+=== RUN   TestSampleIndexInfersInt/small_slice
+=== RUN   TestSampleIndexInfersInt/larger_slice
+=== RUN   TestSampleIndexInfersInt/zero_is_clamped
+=== RUN   TestSampleIndexInfersInt/negative_is_clamped
+--- PASS: TestSampleIndexInfersInt (0.00s)
+    --- PASS: TestSampleIndexInfersInt/single_element (0.00s)
+    --- PASS: TestSampleIndexInfersInt/small_slice (0.00s)
+    --- PASS: TestSampleIndexInfersInt/larger_slice (0.00s)
+    --- PASS: TestSampleIndexInfersInt/zero_is_clamped (0.00s)
+    --- PASS: TestSampleIndexInfersInt/negative_is_clamped (0.00s)
+=== RUN   TestPackageFuncIgnoresPolicySource
+--- PASS: TestPackageFuncIgnoresPolicySource (0.00s)
+=== CONT  TestFieldRulesRunEveryContext
+=== CONT  TestInterfaceMethodCannotDeclareTypeParameters
+=== RUN   TestFieldRulesRunEveryContext/NotBlank_accepts_a_real_value
+=== PAUSE TestFieldRulesRunEveryContext/NotBlank_accepts_a_real_value
+=== CONT  TestGenericMethodValueAndExpression
+=== CONT  TestGenericMethodsAreNotInTheRuntimeMethodSet
+=== CONT  TestQueryChaining
+=== RUN   TestQueryChaining/no_filters
+=== PAUSE TestQueryChaining/no_filters
+=== RUN   TestQueryChaining/published_only
+=== PAUSE TestQueryChaining/published_only
+=== RUN   TestQueryChaining/published_and_long_enough_to_matter
+=== PAUSE TestQueryChaining/published_and_long_enough_to_matter
+=== RUN   TestQueryChaining/filters_that_exclude_everything
+=== CONT  TestFoldMethodMatchesFunction
+=== PAUSE TestQueryChaining/filters_that_exclude_everything
+--- PASS: TestGenericMethodValueAndExpression (0.00s)
+=== RUN   TestFoldMethodMatchesFunction/sum_word_counts_into_an_int
+=== CONT  TestProjectChangesElementType
+=== RUN   TestFoldMethodMatchesFunction/accumulate_into_a_struct
+--- PASS: TestProjectChangesElementType (0.00s)
+=== CONT  TestNamedStringTypeInference
+--- PASS: TestFoldMethodMatchesFunction (0.00s)
+    --- PASS: TestFoldMethodMatchesFunction/sum_word_counts_into_an_int (0.00s)
+    --- PASS: TestFoldMethodMatchesFunction/accumulate_into_a_struct (0.00s)
+=== CONT  TestAppendArgumentDoesNotInfer
+=== RUN   TestNamedStringTypeInference/valid_username
+=== PAUSE TestNamedStringTypeInference/valid_username
+=== RUN   TestNamedStringTypeInference/blank_username
+=== PAUSE TestNamedStringTypeInference/blank_username
+=== RUN   TestNamedStringTypeInference/username_with_a_newline
+=== PAUSE TestNamedStringTypeInference/username_with_a_newline
+=== CONT  TestProjectMethodMatchesFunction
+=== RUN   TestProjectMethodMatchesFunction/titles
+=== PAUSE TestProjectMethodMatchesFunction/titles
+=== RUN   TestProjectMethodMatchesFunction/author_slugs
+=== PAUSE TestProjectMethodMatchesFunction/author_slugs
+=== CONT  TestAssignmentContextStillInfers
+=== RUN   TestProjectMethodMatchesFunction/primary_tag_with_a_fallback_for_untagged_rows
+=== PAUSE TestProjectMethodMatchesFunction/primary_tag_with_a_fallback_for_untagged_rows
+=== CONT  TestStoreAddRejectsDuplicateKey
+--- PASS: TestStoreAddRejectsDuplicateKey (0.00s)
+=== CONT  TestQueryChaining/filters_that_exclude_everything
+=== CONT  TestQueryChaining/no_filters
+--- PASS: TestAssignmentContextStillInfers (0.00s)
+=== CONT  TestQueryChaining/published_and_long_enough_to_matter
+=== CONT  TestQueryChaining/published_only
+=== CONT  TestNamedStringTypeInference/valid_username
+=== CONT  TestNamedStringTypeInference/username_with_a_newline
+=== CONT  TestNamedStringTypeInference/blank_username
+=== CONT  TestProjectMethodMatchesFunction/titles
+=== CONT  TestProjectMethodMatchesFunction/primary_tag_with_a_fallback_for_untagged_rows
+=== CONT  TestErrorMessagesNameTheField
+--- PASS: TestNamedStringTypeInference (0.00s)
+    --- PASS: TestNamedStringTypeInference/valid_username (0.00s)
+    --- PASS: TestNamedStringTypeInference/blank_username (0.00s)
+    --- PASS: TestNamedStringTypeInference/username_with_a_newline (0.00s)
+--- PASS: TestErrorMessagesNameTheField (0.00s)
+=== CONT  TestAppendNeedsExplicitInstantiation
+=== RUN   TestFieldRulesRunEveryContext/NotBlank_rejects_empty
+=== PAUSE TestFieldRulesRunEveryContext/NotBlank_rejects_empty
+=== RUN   TestFieldRulesRunEveryContext/NotBlank_rejects_whitespace_only
+=== PAUSE TestFieldRulesRunEveryContext/NotBlank_rejects_whitespace_only
+=== RUN   TestFieldRulesRunEveryContext/NoControlChars_accepts_printable_text
+=== PAUSE TestFieldRulesRunEveryContext/NoControlChars_accepts_printable_text
+=== RUN   TestFieldRulesRunEveryContext/NoControlChars_rejects_a_tab
+=== PAUSE TestFieldRulesRunEveryContext/NoControlChars_rejects_a_tab
+=== CONT  TestRulePipelineOverChannel
+=== CONT  TestGroupByMethodMatchesFunction
+=== RUN   TestGroupByMethodMatchesFunction/by_author
+=== PAUSE TestGroupByMethodMatchesFunction/by_author
+=== RUN   TestGroupByMethodMatchesFunction/by_publication_state
+=== PAUSE TestGroupByMethodMatchesFunction/by_publication_state
+=== CONT  TestGroupByMethodMatchesFunction/by_author
+=== CONT  TestValidateForm
+=== RUN   TestValidateForm/a_clean_submission
+=== PAUSE TestValidateForm/a_clean_submission
+=== RUN   TestValidateForm/missing_title
+=== PAUSE TestValidateForm/missing_title
+=== RUN   TestValidateForm/two_bad_fields_at_once
+=== PAUSE TestValidateForm/two_bad_fields_at_once
+=== CONT  TestGroupByMethodMatchesFunction/by_publication_state
+=== RUN   TestValidateForm/a_field_the_registry_does_not_know_is_ignored
+=== RUN   TestFieldRulesRunEveryContext/NoControlChars_rejects_a_NUL
+=== PAUSE TestValidateForm/a_field_the_registry_does_not_know_is_ignored
+=== PAUSE TestFieldRulesRunEveryContext/NoControlChars_rejects_a_NUL
+=== RUN   TestFieldRulesRunEveryContext/ASCIIOnly_accepts_ASCII
+=== PAUSE TestFieldRulesRunEveryContext/ASCIIOnly_accepts_ASCII
+=== RUN   TestFieldRulesRunEveryContext/ASCIIOnly_rejects_a_pound_sign
+=== PAUSE TestFieldRulesRunEveryContext/ASCIIOnly_rejects_a_pound_sign
+=== CONT  TestFieldRulesRunEveryContext/NotBlank_accepts_a_real_value
+--- PASS: TestQueryChaining (0.00s)
+    --- PASS: TestQueryChaining/published_and_long_enough_to_matter (0.00s)
+    --- PASS: TestQueryChaining/no_filters (0.00s)
+    --- PASS: TestQueryChaining/published_only (0.00s)
+    --- PASS: TestQueryChaining/filters_that_exclude_everything (0.00s)
+--- PASS: TestAppendNeedsExplicitInstantiation (0.00s)
+--- PASS: TestRulePipelineOverChannel (0.00s)
+=== CONT  TestFieldRulesRunEveryContext/ASCIIOnly_rejects_a_pound_sign
+=== CONT  TestFieldRulesRunEveryContext/ASCIIOnly_accepts_ASCII
+=== CONT  TestFieldRulesRunEveryContext/NoControlChars_rejects_a_NUL
+=== CONT  TestStoreAddAndGet
+=== RUN   TestStoreAddAndGet/existing_published_row
+=== PAUSE TestStoreAddAndGet/existing_published_row
+=== RUN   TestStoreAddAndGet/existing_draft_row
+=== PAUSE TestStoreAddAndGet/existing_draft_row
+=== CONT  TestValidateForm/a_clean_submission
+=== CONT  TestValidateForm/a_field_the_registry_does_not_know_is_ignored
+=== CONT  TestValidateForm/two_bad_fields_at_once
+=== CONT  TestFieldRulesRunEveryContext/NotBlank_rejects_whitespace_only
+=== CONT  TestFieldRulesRunEveryContext/NotBlank_rejects_empty
+=== CONT  TestValidateForm/missing_title
+=== CONT  TestFieldRulesRunEveryContext/NoControlChars_rejects_a_tab
+=== CONT  TestFieldRulesRunEveryContext/NoControlChars_accepts_printable_text
+--- PASS: TestFieldRulesRunEveryContext (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NotBlank_accepts_a_real_value (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/ASCIIOnly_rejects_a_pound_sign (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/ASCIIOnly_accepts_ASCII (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NoControlChars_rejects_a_NUL (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NotBlank_rejects_whitespace_only (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NotBlank_rejects_empty (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NoControlChars_rejects_a_tab (0.00s)
+    --- PASS: TestFieldRulesRunEveryContext/NoControlChars_accepts_printable_text (0.00s)
+=== CONT  TestGroupByNonStringKey
+--- PASS: TestGroupByNonStringKey (0.00s)
+=== CONT  TestProjectMethodMatchesFunction/author_slugs
+--- PASS: TestProjectMethodMatchesFunction (0.00s)
+    --- PASS: TestProjectMethodMatchesFunction/titles (0.00s)
+    --- PASS: TestProjectMethodMatchesFunction/primary_tag_with_a_fallback_for_untagged_rows (0.00s)
+    --- PASS: TestProjectMethodMatchesFunction/author_slugs (0.00s)
+=== RUN   TestStoreAddAndGet/missing_row
+=== PAUSE TestStoreAddAndGet/missing_row
+=== RUN   TestStoreAddAndGet/empty_key
+=== PAUSE TestStoreAddAndGet/empty_key
+=== CONT  TestStoreAddAndGet/existing_published_row
+--- PASS: TestGenericMethodsAreNotInTheRuntimeMethodSet (0.00s)
+=== CONT  TestStoreAddAndGet/empty_key
+=== CONT  TestStoreAddAndGet/missing_row
+=== CONT  TestStoreAddAndGet/existing_draft_row
+--- PASS: TestStoreAddAndGet (0.00s)
+    --- PASS: TestStoreAddAndGet/existing_published_row (0.00s)
+    --- PASS: TestStoreAddAndGet/empty_key (0.00s)
+    --- PASS: TestStoreAddAndGet/missing_row (0.00s)
+    --- PASS: TestStoreAddAndGet/existing_draft_row (0.00s)
+--- PASS: TestGroupByMethodMatchesFunction (0.00s)
+    --- PASS: TestGroupByMethodMatchesFunction/by_author (0.00s)
+    --- PASS: TestGroupByMethodMatchesFunction/by_publication_state (0.00s)
+--- PASS: TestValidateForm (0.00s)
+    --- PASS: TestValidateForm/two_bad_fields_at_once (0.00s)
+    --- PASS: TestValidateForm/missing_title (0.00s)
+    --- PASS: TestValidateForm/a_field_the_registry_does_not_know_is_ignored (0.00s)
+    --- PASS: TestValidateForm/a_clean_submission (0.00s)
+--- PASS: TestInterfaceMethodCannotDeclareTypeParameters (0.00s)
+--- PASS: TestAppendArgumentDoesNotInfer (0.00s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/01-generic-methods	(cached)

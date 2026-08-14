@@ -1,0 +1,170 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3284073	       359.2 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  245666	      4894 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6232	    189701 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2063222	       580.5 ns/op	 392.77 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  129193	      9259 ns/op	 285.88 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3208	    375900 ns/op	 376.63 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  762045	      1552 ns/op	 146.93 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   51301	     23724 ns/op	 111.58 MB/s	   21157 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1186	    979264 ns/op	 144.57 MB/s	  736466 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     787	   1487409 ns/op	 761.46 MB/s	    1902 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     309	   3839374 ns/op	 295.00 MB/s	 2342403 B/op	   17742 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.644s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3136846	       370.9 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  234124	      5001 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6194	    193886 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2004134	       598.7 ns/op	 380.80 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  128167	      9290 ns/op	 284.92 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3217	    369880 ns/op	 382.76 MB/s	  226829 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  779344	      1537 ns/op	 148.36 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50949	     23553 ns/op	 112.38 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1246	    983358 ns/op	 143.97 MB/s	  736469 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     783	   1488888 ns/op	 760.70 MB/s	    1906 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     310	   3819605 ns/op	 296.52 MB/s	 2341315 B/op	   17733 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.313s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3130483	       370.7 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  245788	      4894 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6351	    189804 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2068180	       578.7 ns/op	 393.96 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  130144	      9218 ns/op	 287.16 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3208	    371086 ns/op	 381.52 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  778948	      1527 ns/op	 149.36 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50887	     23521 ns/op	 112.54 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1243	    961132 ns/op	 147.30 MB/s	  736465 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     793	   1512457 ns/op	 748.85 MB/s	    1895 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     314	   3816447 ns/op	 296.77 MB/s	 2341520 B/op	   17735 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.383s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3154188	       366.7 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  249129	      4879 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6321	    190884 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2057434	       582.5 ns/op	 391.42 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  129454	      9297 ns/op	 284.73 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3228	    369711 ns/op	 382.93 MB/s	  226830 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  770608	      1547 ns/op	 147.36 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50593	     23939 ns/op	 110.57 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1232	    978811 ns/op	 144.64 MB/s	  736463 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     781	   1515423 ns/op	 747.38 MB/s	    1909 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     313	   3797031 ns/op	 298.29 MB/s	 2342029 B/op	   17739 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.349s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3096038	       375.9 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  240259	      4928 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6211	    194418 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2006854	       598.7 ns/op	 380.82 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  128814	      9336 ns/op	 283.52 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3180	    374173 ns/op	 378.37 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  777184	      1529 ns/op	 149.15 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   51162	     23419 ns/op	 113.03 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1251	    961987 ns/op	 147.17 MB/s	  736471 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     780	   1500175 ns/op	 754.98 MB/s	    1910 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     312	   3842019 ns/op	 294.79 MB/s	 2341813 B/op	   17737 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.300s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3280588	       362.7 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  244450	      4931 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6254	    192102 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2020350	       597.1 ns/op	 381.83 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  127716	      9336 ns/op	 283.52 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3206	    373164 ns/op	 379.39 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  783346	      1538 ns/op	 148.28 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50870	     23629 ns/op	 112.03 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1226	    972251 ns/op	 145.62 MB/s	  736464 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     789	   1499506 ns/op	 755.32 MB/s	    1900 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     313	   3824088 ns/op	 296.18 MB/s	 2341839 B/op	   17737 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.370s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3124880	       366.9 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  244717	      4916 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6240	    193932 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2063650	       582.2 ns/op	 391.60 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  129238	      9282 ns/op	 285.19 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3174	    372007 ns/op	 380.57 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  781932	      1533 ns/op	 148.72 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   51094	     23519 ns/op	 112.55 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1233	    967352 ns/op	 146.35 MB/s	  736459 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     784	   1494659 ns/op	 757.77 MB/s	    1905 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     308	   3837391 ns/op	 295.15 MB/s	 2341497 B/op	   17734 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.280s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3169088	       369.1 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  244011	      4895 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6301	    190074 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2069733	       579.1 ns/op	 393.72 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  130202	      9179 ns/op	 288.38 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3199	    374455 ns/op	 378.08 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  777692	      1533 ns/op	 148.69 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50930	     23535 ns/op	 112.47 MB/s	   21158 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1242	    965540 ns/op	 146.63 MB/s	  736472 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     786	   1479192 ns/op	 765.69 MB/s	    1903 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     313	   3840554 ns/op	 294.91 MB/s	 2341571 B/op	   17735 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.273s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3117396	       373.2 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  239028	      5018 ns/op	    3027 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6040	    195466 ns/op	  147614 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 2055814	       589.0 ns/op	 387.10 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  128073	      9360 ns/op	 282.80 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3182	    375097 ns/op	 377.44 MB/s	  226829 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  775381	      1551 ns/op	 147.02 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50702	     23525 ns/op	 112.52 MB/s	   21157 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1244	    965432 ns/op	 146.64 MB/s	  736473 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     788	   1490471 ns/op	 759.89 MB/s	    1901 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     312	   3862669 ns/op	 293.22 MB/s	 2342011 B/op	   17739 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.314s
+goos: darwin
+goarch: arm64
+pkg: github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare
+cpu: Apple M4 Pro
+BenchmarkMarshal/status_flat-14         	 3141932	       372.1 ns/op	     352 B/op	       2 allocs/op
+BenchmarkMarshal/config_nested-14       	  242030	      4998 ns/op	    3028 B/op	      12 allocs/op
+BenchmarkMarshal/logbatch_array-14      	    6146	    194337 ns/op	  147613 B/op	       2 allocs/op
+BenchmarkUnmarshalStruct/status_flat-14 	 1975960	       599.4 ns/op	 380.39 MB/s	     112 B/op	       1 allocs/op
+BenchmarkUnmarshalStruct/config_nested-14         	  129096	      9416 ns/op	 281.11 MB/s	    3578 B/op	      60 allocs/op
+BenchmarkUnmarshalStruct/logbatch_array-14        	    3146	    375967 ns/op	 376.56 MB/s	  226828 B/op	    2213 allocs/op
+BenchmarkUnmarshalAny/status_flat-14              	  780601	      1537 ns/op	 148.32 MB/s	    1224 B/op	      27 allocs/op
+BenchmarkUnmarshalAny/config_nested-14            	   50907	     23519 ns/op	 112.55 MB/s	   21157 B/op	     516 allocs/op
+BenchmarkUnmarshalAny/logbatch_array-14           	    1249	    961785 ns/op	 147.20 MB/s	  736479 B/op	   17128 allocs/op
+BenchmarkEncoderStream/logbatch_array-14          	     787	   1499965 ns/op	 755.08 MB/s	    1902 B/op	      16 allocs/op
+BenchmarkDecoderStream/logbatch_array-14          	     310	   3858842 ns/op	 293.51 MB/s	 2341668 B/op	   17736 allocs/op
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/compare	13.323s

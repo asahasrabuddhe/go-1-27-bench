@@ -1,0 +1,181 @@
+=== RUN   TestNewChainProducesAnMLDSACertificate
+=== RUN   TestNewChainProducesAnMLDSACertificate/ML-DSA-44
+    certs_test.go:63: CERTSIZE ML-DSA-44 root=4051 intermediate=4090 leaf=4079 served-chain=8169
+=== RUN   TestNewChainProducesAnMLDSACertificate/ML-DSA-65
+    certs_test.go:63: CERTSIZE ML-DSA-65 root=5580 intermediate=5619 leaf=5608 served-chain=11227
+=== RUN   TestNewChainProducesAnMLDSACertificate/ML-DSA-87
+    certs_test.go:63: CERTSIZE ML-DSA-87 root=7538 intermediate=7577 leaf=7566 served-chain=15143
+=== RUN   TestNewChainProducesAnMLDSACertificate/ECDSA-P256
+    certs_test.go:63: CERTSIZE ECDSA-P256 root=457 intermediate=495 leaf=483 served-chain=978
+--- PASS: TestNewChainProducesAnMLDSACertificate (0.01s)
+    --- PASS: TestNewChainProducesAnMLDSACertificate/ML-DSA-44 (0.00s)
+    --- PASS: TestNewChainProducesAnMLDSACertificate/ML-DSA-65 (0.00s)
+    --- PASS: TestNewChainProducesAnMLDSACertificate/ML-DSA-87 (0.00s)
+    --- PASS: TestNewChainProducesAnMLDSACertificate/ECDSA-P256 (0.00s)
+=== RUN   TestChainVerifies
+=== RUN   TestChainVerifies/ML-DSA-44
+=== RUN   TestChainVerifies/ML-DSA-65
+=== RUN   TestChainVerifies/ML-DSA-87
+=== RUN   TestChainVerifies/ECDSA-P256
+--- PASS: TestChainVerifies (0.01s)
+    --- PASS: TestChainVerifies/ML-DSA-44 (0.00s)
+    --- PASS: TestChainVerifies/ML-DSA-65 (0.00s)
+    --- PASS: TestChainVerifies/ML-DSA-87 (0.00s)
+    --- PASS: TestChainVerifies/ECDSA-P256 (0.00s)
+=== RUN   TestChainRejectsATamperedLeaf
+=== RUN   TestChainRejectsATamperedLeaf/ML-DSA-65
+=== RUN   TestChainRejectsATamperedLeaf/ECDSA-P256
+--- PASS: TestChainRejectsATamperedLeaf (0.00s)
+    --- PASS: TestChainRejectsATamperedLeaf/ML-DSA-65 (0.00s)
+    --- PASS: TestChainRejectsATamperedLeaf/ECDSA-P256 (0.00s)
+=== RUN   TestMLDSACertificateRoundTripsThroughPKCS8
+=== RUN   TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-44
+    certs_test.go:173: PKCS8SIZE ML-DSA-44 private-key-pkcs8=54 public-key=1312
+=== RUN   TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-65
+    certs_test.go:173: PKCS8SIZE ML-DSA-65 private-key-pkcs8=54 public-key=1952
+=== RUN   TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-87
+    certs_test.go:173: PKCS8SIZE ML-DSA-87 private-key-pkcs8=54 public-key=2592
+--- PASS: TestMLDSACertificateRoundTripsThroughPKCS8 (0.00s)
+    --- PASS: TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-44 (0.00s)
+    --- PASS: TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-65 (0.00s)
+    --- PASS: TestMLDSACertificateRoundTripsThroughPKCS8/ML-DSA-87 (0.00s)
+=== RUN   TestCertificateSizeIsStableForMLDSA
+=== RUN   TestCertificateSizeIsStableForMLDSA/ML-DSA-44
+=== RUN   TestCertificateSizeIsStableForMLDSA/ML-DSA-65
+=== RUN   TestCertificateSizeIsStableForMLDSA/ML-DSA-87
+--- PASS: TestCertificateSizeIsStableForMLDSA (0.02s)
+    --- PASS: TestCertificateSizeIsStableForMLDSA/ML-DSA-44 (0.00s)
+    --- PASS: TestCertificateSizeIsStableForMLDSA/ML-DSA-65 (0.01s)
+    --- PASS: TestCertificateSizeIsStableForMLDSA/ML-DSA-87 (0.01s)
+=== RUN   TestHandshakeNegotiatesMLDSA
+=== RUN   TestHandshakeNegotiatesMLDSA/ML-DSA-44
+    handshake_test.go:73: HANDSHAKE ML-DSA-44 scheme=MLDSA44 curve=X25519MLKEM768 suite=0x1301 leaf=4079 chain=8169 written=1549 read=11970 total=13519 app=90
+=== RUN   TestHandshakeNegotiatesMLDSA/ML-DSA-65
+    handshake_test.go:73: HANDSHAKE ML-DSA-65 scheme=MLDSA65 curve=X25519MLKEM768 suite=0x1301 leaf=5608 chain=11227 written=1549 read=15917 total=17466 app=90
+=== RUN   TestHandshakeNegotiatesMLDSA/ML-DSA-87
+    handshake_test.go:73: HANDSHAKE ML-DSA-87 scheme=MLDSA87 curve=X25519MLKEM768 suite=0x1301 leaf=7566 chain=15143 written=1549 read=21151 total=22700 app=90
+=== RUN   TestHandshakeNegotiatesMLDSA/ECDSA-P256
+    handshake_test.go:73: HANDSHAKE ECDSA-P256 scheme=ECDSAWithP256AndSHA256 curve=X25519MLKEM768 suite=0x1301 leaf=483 chain=979 written=1549 read=2431 total=3980 app=90
+--- PASS: TestHandshakeNegotiatesMLDSA (0.01s)
+    --- PASS: TestHandshakeNegotiatesMLDSA/ML-DSA-44 (0.00s)
+    --- PASS: TestHandshakeNegotiatesMLDSA/ML-DSA-65 (0.00s)
+    --- PASS: TestHandshakeNegotiatesMLDSA/ML-DSA-87 (0.01s)
+    --- PASS: TestHandshakeNegotiatesMLDSA/ECDSA-P256 (0.00s)
+=== RUN   TestHandshakeSignerOptsAreDirectSigning
+=== RUN   TestHandshakeSignerOptsAreDirectSigning/ML-DSA-44
+=== RUN   TestHandshakeSignerOptsAreDirectSigning/ML-DSA-65
+=== RUN   TestHandshakeSignerOptsAreDirectSigning/ML-DSA-87
+=== RUN   TestHandshakeSignerOptsAreDirectSigning/ECDSA-P256
+--- PASS: TestHandshakeSignerOptsAreDirectSigning (0.01s)
+    --- PASS: TestHandshakeSignerOptsAreDirectSigning/ML-DSA-44 (0.00s)
+    --- PASS: TestHandshakeSignerOptsAreDirectSigning/ML-DSA-65 (0.00s)
+    --- PASS: TestHandshakeSignerOptsAreDirectSigning/ML-DSA-87 (0.00s)
+    --- PASS: TestHandshakeSignerOptsAreDirectSigning/ECDSA-P256 (0.00s)
+=== RUN   TestHandshakeFailsWhenTheSchemeIsNotAllowed
+=== RUN   TestHandshakeFailsWhenTheSchemeIsNotAllowed/ML-DSA-65_key_pinned_to_ML-DSA-44
+    handshake_test.go:174: EXPECTEDERROR ML-DSA-65 key pinned to ML-DSA-44: remote error: tls: handshake failure
+=== RUN   TestHandshakeFailsWhenTheSchemeIsNotAllowed/ML-DSA-65_key_pinned_to_ECDSA
+    handshake_test.go:174: EXPECTEDERROR ML-DSA-65 key pinned to ECDSA: remote error: tls: handshake failure
+=== RUN   TestHandshakeFailsWhenTheSchemeIsNotAllowed/ECDSA_key_pinned_to_ML-DSA-65
+    handshake_test.go:174: EXPECTEDERROR ECDSA key pinned to ML-DSA-65: remote error: tls: handshake failure
+--- PASS: TestHandshakeFailsWhenTheSchemeIsNotAllowed (0.01s)
+    --- PASS: TestHandshakeFailsWhenTheSchemeIsNotAllowed/ML-DSA-65_key_pinned_to_ML-DSA-44 (0.00s)
+    --- PASS: TestHandshakeFailsWhenTheSchemeIsNotAllowed/ML-DSA-65_key_pinned_to_ECDSA (0.00s)
+    --- PASS: TestHandshakeFailsWhenTheSchemeIsNotAllowed/ECDSA_key_pinned_to_ML-DSA-65 (0.00s)
+=== RUN   TestMLDSARequiresTLS13
+    handshake_test.go:193: EXPECTEDERROR ML-DSA over TLS 1.2: remote error: tls: internal error
+--- PASS: TestMLDSARequiresTLS13 (0.00s)
+=== RUN   TestHandshakeBytesAreStable
+=== RUN   TestHandshakeBytesAreStable/ML-DSA-44
+    handshake_test.go:235: HANDSHAKESPREAD ML-DSA-44 samples=5 min=13519 max=13519
+=== RUN   TestHandshakeBytesAreStable/ML-DSA-65
+    handshake_test.go:235: HANDSHAKESPREAD ML-DSA-65 samples=5 min=17466 max=17466
+=== RUN   TestHandshakeBytesAreStable/ML-DSA-87
+    handshake_test.go:235: HANDSHAKESPREAD ML-DSA-87 samples=5 min=22700 max=22700
+=== RUN   TestHandshakeBytesAreStable/ECDSA-P256
+    handshake_test.go:235: HANDSHAKESPREAD ECDSA-P256 samples=5 min=3979 max=3981
+--- PASS: TestHandshakeBytesAreStable (0.02s)
+    --- PASS: TestHandshakeBytesAreStable/ML-DSA-44 (0.01s)
+    --- PASS: TestHandshakeBytesAreStable/ML-DSA-65 (0.01s)
+    --- PASS: TestHandshakeBytesAreStable/ML-DSA-87 (0.01s)
+    --- PASS: TestHandshakeBytesAreStable/ECDSA-P256 (0.00s)
+=== RUN   TestSignAndVerifyManifest
+=== RUN   TestSignAndVerifyManifest/ML-DSA-44
+=== RUN   TestSignAndVerifyManifest/ML-DSA-65
+=== RUN   TestSignAndVerifyManifest/ML-DSA-87
+--- PASS: TestSignAndVerifyManifest (0.00s)
+    --- PASS: TestSignAndVerifyManifest/ML-DSA-44 (0.00s)
+    --- PASS: TestSignAndVerifyManifest/ML-DSA-65 (0.00s)
+    --- PASS: TestSignAndVerifyManifest/ML-DSA-87 (0.00s)
+=== RUN   TestVerifyManifestRejects
+=== RUN   TestVerifyManifestRejects/digest_of_one_artefact_swapped
+=== RUN   TestVerifyManifestRejects/version_bumped_after_signing
+=== RUN   TestVerifyManifestRejects/artefact_appended_after_signing
+=== RUN   TestVerifyManifestRejects/verified_against_an_unrelated_key
+=== RUN   TestVerifyManifestRejects/attacker_substitutes_their_own_key_and_signature
+=== RUN   TestVerifyManifestRejects/algorithm_label_does_not_match_the_pinned_key
+=== RUN   TestVerifyManifestRejects/signature_truncated_in_transit
+--- PASS: TestVerifyManifestRejects (0.00s)
+    --- PASS: TestVerifyManifestRejects/digest_of_one_artefact_swapped (0.00s)
+    --- PASS: TestVerifyManifestRejects/version_bumped_after_signing (0.00s)
+    --- PASS: TestVerifyManifestRejects/artefact_appended_after_signing (0.00s)
+    --- PASS: TestVerifyManifestRejects/verified_against_an_unrelated_key (0.00s)
+    --- PASS: TestVerifyManifestRejects/attacker_substitutes_their_own_key_and_signature (0.00s)
+    --- PASS: TestVerifyManifestRejects/algorithm_label_does_not_match_the_pinned_key (0.00s)
+    --- PASS: TestVerifyManifestRejects/signature_truncated_in_transit (0.00s)
+=== RUN   TestManifestSigningBytesAreCanonical
+=== RUN   TestManifestSigningBytesAreCanonical/artefacts_in_a_different_order
+=== RUN   TestManifestSigningBytesAreCanonical/release_time_in_a_different_zone
+--- PASS: TestManifestSigningBytesAreCanonical (0.00s)
+    --- PASS: TestManifestSigningBytesAreCanonical/artefacts_in_a_different_order (0.00s)
+    --- PASS: TestManifestSigningBytesAreCanonical/release_time_in_a_different_zone (0.00s)
+=== RUN   TestManifestContextIsBound
+=== RUN   TestManifestContextIsBound/context_
+=== RUN   TestManifestContextIsBound/context_ajitem.com/go-1-27-bench/05-mldsa/token/v1
+=== RUN   TestManifestContextIsBound/context_ajitem.com/release-manifest/v2
+--- PASS: TestManifestContextIsBound (0.00s)
+    --- PASS: TestManifestContextIsBound/context_ (0.00s)
+    --- PASS: TestManifestContextIsBound/context_ajitem.com/go-1-27-bench/05-mldsa/token/v1 (0.00s)
+    --- PASS: TestManifestContextIsBound/context_ajitem.com/release-manifest/v2 (0.00s)
+=== RUN   TestIssueAndVerifyToken
+=== RUN   TestIssueAndVerifyToken/ML-DSA-44
+    token_test.go:68: TOKENSIZE ML-DSA-44 total=3411 payload=183 signature-b64=3227 signature-raw=2420
+=== RUN   TestIssueAndVerifyToken/ML-DSA-65
+    token_test.go:68: TOKENSIZE ML-DSA-65 total=4596 payload=183 signature-b64=4412 signature-raw=3309
+=== RUN   TestIssueAndVerifyToken/ML-DSA-87
+    token_test.go:68: TOKENSIZE ML-DSA-87 total=6354 payload=183 signature-b64=6170 signature-raw=4627
+--- PASS: TestIssueAndVerifyToken (0.00s)
+    --- PASS: TestIssueAndVerifyToken/ML-DSA-44 (0.00s)
+    --- PASS: TestIssueAndVerifyToken/ML-DSA-65 (0.00s)
+    --- PASS: TestIssueAndVerifyToken/ML-DSA-87 (0.00s)
+=== RUN   TestVerifyTokenRejects
+=== RUN   TestVerifyTokenRejects/empty_string
+=== RUN   TestVerifyTokenRejects/no_separator
+=== RUN   TestVerifyTokenRejects/payload_is_not_base64url
+=== RUN   TestVerifyTokenRejects/payload_is_not_JSON
+=== RUN   TestVerifyTokenRejects/signature_belongs_to_a_different_key
+=== RUN   TestVerifyTokenRejects/claims_edited,_signature_left_alone
+=== RUN   TestVerifyTokenRejects/presented_one_second_after_expiry
+=== RUN   TestVerifyTokenRejects/presented_before_it_was_issued
+--- PASS: TestVerifyTokenRejects (0.00s)
+    --- PASS: TestVerifyTokenRejects/empty_string (0.00s)
+    --- PASS: TestVerifyTokenRejects/no_separator (0.00s)
+    --- PASS: TestVerifyTokenRejects/payload_is_not_base64url (0.00s)
+    --- PASS: TestVerifyTokenRejects/payload_is_not_JSON (0.00s)
+    --- PASS: TestVerifyTokenRejects/signature_belongs_to_a_different_key (0.00s)
+    --- PASS: TestVerifyTokenRejects/claims_edited,_signature_left_alone (0.00s)
+    --- PASS: TestVerifyTokenRejects/presented_one_second_after_expiry (0.00s)
+    --- PASS: TestVerifyTokenRejects/presented_before_it_was_issued (0.00s)
+=== RUN   TestTokenSizeAgainstHeaderLimits
+=== RUN   TestTokenSizeAgainstHeaderLimits/ML-DSA-44
+    token_test.go:209: HEADERSIZE ML-DSA-44 authorization-header=3435 bytes (nginx default buffer 8192, net/http default 1048576)
+=== RUN   TestTokenSizeAgainstHeaderLimits/ML-DSA-65
+    token_test.go:209: HEADERSIZE ML-DSA-65 authorization-header=4620 bytes (nginx default buffer 8192, net/http default 1048576)
+=== RUN   TestTokenSizeAgainstHeaderLimits/ML-DSA-87
+    token_test.go:209: HEADERSIZE ML-DSA-87 authorization-header=6378 bytes (nginx default buffer 8192, net/http default 1048576)
+--- PASS: TestTokenSizeAgainstHeaderLimits (0.00s)
+    --- PASS: TestTokenSizeAgainstHeaderLimits/ML-DSA-44 (0.00s)
+    --- PASS: TestTokenSizeAgainstHeaderLimits/ML-DSA-65 (0.00s)
+    --- PASS: TestTokenSizeAgainstHeaderLimits/ML-DSA-87 (0.00s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/05-mldsa	0.620s

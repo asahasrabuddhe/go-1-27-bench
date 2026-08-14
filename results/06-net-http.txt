@@ -1,0 +1,56 @@
+=== RUN   TestAutomaticBodyDrainingControlsConnectionReuse
+=== RUN   TestAutomaticBodyDrainingControlsConnectionReuse/small_status_body_drains_and_the_connection_is_reused
+    drain_test.go:73: body size: 32768 bytes, polls: 5, connections accepted: 1
+=== RUN   TestAutomaticBodyDrainingControlsConnectionReuse/oversized_status_body_is_not_drained_and_every_poll_pays_for_a_new_connection
+    drain_test.go:73: body size: 327680 bytes, polls: 5, connections accepted: 5
+--- PASS: TestAutomaticBodyDrainingControlsConnectionReuse (0.05s)
+    --- PASS: TestAutomaticBodyDrainingControlsConnectionReuse/small_status_body_drains_and_the_connection_is_reused (0.03s)
+    --- PASS: TestAutomaticBodyDrainingControlsConnectionReuse/oversized_status_body_is_not_drained_and_every_poll_pays_for_a_new_connection (0.03s)
+=== RUN   TestDrainedConnectionCarriesFreshRequestsCorrectly
+--- PASS: TestDrainedConnectionCarriesFreshRequestsCorrectly (0.02s)
+=== RUN   TestMaxHeaderBytesRejectsOversizedRequest
+=== RUN   TestMaxHeaderBytesRejectsOversizedRequest/a_single_hop's_trace_context_fits_easily
+    headerlimits_test.go:105: hopCount=1 status=200 body=""
+=== RUN   TestMaxHeaderBytesRejectsOversizedRequest/a_handful_of_hops_still_fits_under_8KiB
+    headerlimits_test.go:105: hopCount=10 status=200 body=""
+=== RUN   TestMaxHeaderBytesRejectsOversizedRequest/a_proxy_chain_that_kept_appending_instead_of_replacing_blows_the_budget
+    headerlimits_test.go:105: hopCount=100 status=431 body="431 Request Header Fields Too Large"
+--- PASS: TestMaxHeaderBytesRejectsOversizedRequest (0.50s)
+    --- PASS: TestMaxHeaderBytesRejectsOversizedRequest/a_single_hop's_trace_context_fits_easily (0.00s)
+    --- PASS: TestMaxHeaderBytesRejectsOversizedRequest/a_handful_of_hops_still_fits_under_8KiB (0.00s)
+    --- PASS: TestMaxHeaderBytesRejectsOversizedRequest/a_proxy_chain_that_kept_appending_instead_of_replacing_blows_the_budget (0.50s)
+=== RUN   TestMaxHeaderValueCountDoesNotExist
+--- PASS: TestMaxHeaderValueCountDoesNotExist (0.00s)
+=== RUN   TestClientPriorityChangesServeOrder
+=== RUN   TestClientPriorityChangesServeOrder/rfc9218_scheduler_honours_client_priority
+    priority_test.go:205: connections accepted: 1
+    priority_test.go:205: body size: 1048576 bytes
+    priority_test.go:205:   receipt-urgent-a      40960 bytes written during stall (3.91%),  1048576 bytes read at completion
+    priority_test.go:205:   receipt-urgent-b      49152 bytes written during stall (4.69%),  1048576 bytes read at completion
+    priority_test.go:205:   ledger-bulk-a         16384 bytes written during stall (1.56%),  1048576 bytes read at completion
+    priority_test.go:205:   ledger-bulk-b         16384 bytes written during stall (1.56%),  1048576 bytes read at completion
+    priority_test.go:221: attempt 1: urgent group stall share: 73.3%, bulk group stall share: 26.7%
+=== RUN   TestClientPriorityChangesServeOrder/DisableClientPriority_falls_back_to_round_robin
+    priority_test.go:205: connections accepted: 1
+    priority_test.go:205: body size: 1048576 bytes
+    priority_test.go:205:   receipt-urgent-a      32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:205:   receipt-urgent-b      32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:205:   ledger-bulk-a         24576 bytes written during stall (2.34%),  1048576 bytes read at completion
+    priority_test.go:205:   ledger-bulk-b         32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:221: attempt 1: urgent group stall share: 53.3%, bulk group stall share: 46.7%
+--- PASS: TestClientPriorityChangesServeOrder (0.64s)
+    --- PASS: TestClientPriorityChangesServeOrder/rfc9218_scheduler_honours_client_priority (0.32s)
+    --- PASS: TestClientPriorityChangesServeOrder/DisableClientPriority_falls_back_to_round_robin (0.32s)
+=== RUN   TestIntermediaryHeaderDisablesClientPriority
+    priority_test.go:286: connections accepted: 1
+    priority_test.go:286: body size: 1048576 bytes
+    priority_test.go:286:   receipt-urgent-a      32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:286:   receipt-urgent-b      32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:286:   ledger-bulk-a         24576 bytes written during stall (2.34%),  1048576 bytes read at completion
+    priority_test.go:286:   ledger-bulk-b         32768 bytes written during stall (3.12%),  1048576 bytes read at completion
+    priority_test.go:293: attempt 1: bulk group stall share: 46.7%
+--- PASS: TestIntermediaryHeaderDisablesClientPriority (0.32s)
+=== RUN   TestDisableClientPriorityFieldExists
+--- PASS: TestDisableClientPriorityFieldExists (0.00s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/06-net-http	2.049s

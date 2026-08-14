@@ -54,7 +54,8 @@ bench:
 # ---------------------------------------------------------------------------
 
 ## bench-json: encoding/json marshal and unmarshal, 1.26 against rc1.
-bench-json: | $(RESULTS)
+bench-json:
+	@mkdir -p $(RESULTS)
 	@rm -f $(RESULTS)/02-json-v2-126.txt $(RESULTS)/02-json-v2-127.txt
 	@for i in $$(seq 1 $(BENCHCOUNT)); do \
 		echo "  json sample $$i/$(BENCHCOUNT)"; \
@@ -69,7 +70,8 @@ bench-json: | $(RESULTS)
 		| tee $(RESULTS)/02-json-v2-benchstat.txt
 
 ## bench-alloc: allocation size sweep, 1.26 against rc1, plus the experiment off.
-bench-alloc: | $(RESULTS)
+bench-alloc:
+	@mkdir -p $(RESULTS)
 	@rm -f $(RESULTS)/04-allocation-126.txt \
 	       $(RESULTS)/04-allocation-127.txt \
 	       $(RESULTS)/04-allocation-127-nossm.txt
@@ -89,14 +91,12 @@ bench-alloc: | $(RESULTS)
 		go1.27rc1-nossm=$(RESULTS)/04-allocation-127-nossm.txt \
 		| tee $(RESULTS)/04-allocation-benchstat.txt
 
-$(RESULTS):
-	mkdir -p $(RESULTS)
-
 ## results: run everything and write one file per topic into results/.
 ##
 ## Run this with the machine otherwise idle. Concurrent work invalidates every
 ## timing number in here.
-results: | $(RESULTS)
+results:
+	@mkdir -p $(RESULTS)
 	@echo "==> environment"
 	@{ $(GO127) version; $(GO126) version; date -u; } > $(RESULTS)/00-environment.txt
 	@echo "==> 01-generic-methods"

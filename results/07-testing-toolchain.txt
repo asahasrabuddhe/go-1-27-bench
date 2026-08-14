@@ -1,0 +1,114 @@
+=== RUN   TestClientBackoffSchedule
+=== RUN   TestClientBackoffSchedule/first_attempt_succeeds
+=== RUN   TestClientBackoffSchedule/two_503s_then_accepted
+=== RUN   TestClientBackoffSchedule/exhausts_all_attempts_on_persistent_503
+=== RUN   TestClientBackoffSchedule/does_not_retry_400
+=== RUN   TestClientBackoffSchedule/retry-after_seconds_overrides_computed_backoff
+=== RUN   TestClientBackoffSchedule/retry-after_shorter_than_computed_backoff_is_ignored
+=== RUN   TestClientBackoffSchedule/retry-after_longer_than_MaxRetryAfter_is_clamped
+=== RUN   TestClientBackoffSchedule/unparseable_retry-after_falls_back_to_computed_backoff
+=== RUN   TestClientBackoffSchedule/retry-after_ignored_when_policy_disables_it
+=== RUN   TestClientBackoffSchedule/constant_backoff_when_multiplier_is_one
+--- PASS: TestClientBackoffSchedule (0.01s)
+    --- PASS: TestClientBackoffSchedule/first_attempt_succeeds (0.00s)
+    --- PASS: TestClientBackoffSchedule/two_503s_then_accepted (0.00s)
+    --- PASS: TestClientBackoffSchedule/exhausts_all_attempts_on_persistent_503 (0.00s)
+    --- PASS: TestClientBackoffSchedule/does_not_retry_400 (0.00s)
+    --- PASS: TestClientBackoffSchedule/retry-after_seconds_overrides_computed_backoff (0.00s)
+    --- PASS: TestClientBackoffSchedule/retry-after_shorter_than_computed_backoff_is_ignored (0.00s)
+    --- PASS: TestClientBackoffSchedule/retry-after_longer_than_MaxRetryAfter_is_clamped (0.00s)
+    --- PASS: TestClientBackoffSchedule/unparseable_retry-after_falls_back_to_computed_backoff (0.00s)
+    --- PASS: TestClientBackoffSchedule/retry-after_ignored_when_policy_disables_it (0.00s)
+    --- PASS: TestClientBackoffSchedule/constant_backoff_when_multiplier_is_one (0.00s)
+=== RUN   TestClientTotalElapsed
+=== RUN   TestClientTotalElapsed/one_attempt
+=== RUN   TestClientTotalElapsed/two_attempts
+=== RUN   TestClientTotalElapsed/three_attempts
+=== RUN   TestClientTotalElapsed/four_attempts
+=== RUN   TestClientTotalElapsed/five_attempts
+--- PASS: TestClientTotalElapsed (0.00s)
+    --- PASS: TestClientTotalElapsed/one_attempt (0.00s)
+    --- PASS: TestClientTotalElapsed/two_attempts (0.00s)
+    --- PASS: TestClientTotalElapsed/three_attempts (0.00s)
+    --- PASS: TestClientTotalElapsed/four_attempts (0.00s)
+    --- PASS: TestClientTotalElapsed/five_attempts (0.00s)
+=== RUN   TestClientContextDeadline
+=== RUN   TestClientContextDeadline/deadline_during_first_backoff
+=== RUN   TestClientContextDeadline/deadline_during_third_backoff
+=== RUN   TestClientContextDeadline/deadline_beyond_full_schedule
+--- PASS: TestClientContextDeadline (0.00s)
+    --- PASS: TestClientContextDeadline/deadline_during_first_backoff (0.00s)
+    --- PASS: TestClientContextDeadline/deadline_during_third_backoff (0.00s)
+    --- PASS: TestClientContextDeadline/deadline_beyond_full_schedule (0.00s)
+=== RUN   TestClientOnRetryCallback
+--- PASS: TestClientOnRetryCallback (0.00s)
+=== RUN   TestClientRetriesTransportErrors
+--- PASS: TestClientRetriesTransportErrors (0.00s)
+=== RUN   TestPolicyDelay
+=== RUN   TestPolicyDelay/attempt1
+=== RUN   TestPolicyDelay/attempt2
+=== RUN   TestPolicyDelay/attempt3
+=== RUN   TestPolicyDelay/attempt4
+=== RUN   TestPolicyDelay/attempt5
+=== RUN   TestPolicyDelay/attempt9
+--- PASS: TestPolicyDelay (0.00s)
+    --- PASS: TestPolicyDelay/attempt1 (0.00s)
+    --- PASS: TestPolicyDelay/attempt2 (0.00s)
+    --- PASS: TestPolicyDelay/attempt3 (0.00s)
+    --- PASS: TestPolicyDelay/attempt4 (0.00s)
+    --- PASS: TestPolicyDelay/attempt5 (0.00s)
+    --- PASS: TestPolicyDelay/attempt9 (0.00s)
+=== RUN   TestPolicyDelayJitter
+--- PASS: TestPolicyDelayJitter (0.00s)
+=== RUN   TestParseRetryAfter
+=== RUN   TestParseRetryAfter/delta_seconds
+=== RUN   TestParseRetryAfter/zero_seconds
+=== RUN   TestParseRetryAfter/http_date_in_the_future
+=== RUN   TestParseRetryAfter/http_date_in_the_past
+=== RUN   TestParseRetryAfter/empty_header
+=== RUN   TestParseRetryAfter/non-numeric
+=== RUN   TestParseRetryAfter/negative_seconds
+=== RUN   TestParseRetryAfter/fractional_seconds
+=== RUN   TestParseRetryAfter/leading_whitespace_is_trimmed
+--- PASS: TestParseRetryAfter (0.00s)
+    --- PASS: TestParseRetryAfter/delta_seconds (0.00s)
+    --- PASS: TestParseRetryAfter/zero_seconds (0.00s)
+    --- PASS: TestParseRetryAfter/http_date_in_the_future (0.00s)
+    --- PASS: TestParseRetryAfter/http_date_in_the_past (0.00s)
+    --- PASS: TestParseRetryAfter/empty_header (0.00s)
+    --- PASS: TestParseRetryAfter/non-numeric (0.00s)
+    --- PASS: TestParseRetryAfter/negative_seconds (0.00s)
+    --- PASS: TestParseRetryAfter/fractional_seconds (0.00s)
+    --- PASS: TestParseRetryAfter/leading_whitespace_is_trimmed (0.00s)
+=== RUN   TestIsRetryableStatus
+=== RUN   TestIsRetryableStatus/200
+=== RUN   TestIsRetryableStatus/202
+=== RUN   TestIsRetryableStatus/301
+=== RUN   TestIsRetryableStatus/400
+=== RUN   TestIsRetryableStatus/401
+=== RUN   TestIsRetryableStatus/404
+=== RUN   TestIsRetryableStatus/409
+=== RUN   TestIsRetryableStatus/422
+=== RUN   TestIsRetryableStatus/429
+=== RUN   TestIsRetryableStatus/500
+=== RUN   TestIsRetryableStatus/501
+=== RUN   TestIsRetryableStatus/502
+=== RUN   TestIsRetryableStatus/503
+=== RUN   TestIsRetryableStatus/504
+--- PASS: TestIsRetryableStatus (0.00s)
+    --- PASS: TestIsRetryableStatus/200 (0.00s)
+    --- PASS: TestIsRetryableStatus/202 (0.00s)
+    --- PASS: TestIsRetryableStatus/301 (0.00s)
+    --- PASS: TestIsRetryableStatus/400 (0.00s)
+    --- PASS: TestIsRetryableStatus/401 (0.00s)
+    --- PASS: TestIsRetryableStatus/404 (0.00s)
+    --- PASS: TestIsRetryableStatus/409 (0.00s)
+    --- PASS: TestIsRetryableStatus/422 (0.00s)
+    --- PASS: TestIsRetryableStatus/429 (0.00s)
+    --- PASS: TestIsRetryableStatus/500 (0.00s)
+    --- PASS: TestIsRetryableStatus/501 (0.00s)
+    --- PASS: TestIsRetryableStatus/502 (0.00s)
+    --- PASS: TestIsRetryableStatus/503 (0.00s)
+    --- PASS: TestIsRetryableStatus/504 (0.00s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/07-testing-toolchain/retry	0.473s

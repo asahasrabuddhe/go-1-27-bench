@@ -1,0 +1,205 @@
+=== RUN   TestOptionSets
+=== RUN   TestOptionSets/V1Semantics/duplicate
+=== RUN   TestOptionSets/V1Semantics/invalid_utf8
+=== RUN   TestOptionSets/V1Semantics/mixed_case
+=== RUN   TestOptionSets/V1Semantics/unknown_member
+=== RUN   TestOptionSets/V1SemanticsStrictText/duplicate
+=== RUN   TestOptionSets/V1SemanticsStrictText/invalid_utf8
+=== RUN   TestOptionSets/V1SemanticsStrictText/mixed_case
+=== RUN   TestOptionSets/V2Defaults/duplicate
+=== RUN   TestOptionSets/V2Defaults/invalid_utf8
+=== RUN   TestOptionSets/V2Defaults/mixed_case
+=== RUN   TestOptionSets/V2Defaults/unknown_member
+=== RUN   TestOptionSets/V2Strict/unknown_member
+=== RUN   TestOptionSets/V2Strict/mixed_case
+=== RUN   TestOptionSets/V2CaseInsensitive/mixed_case
+=== RUN   TestOptionSets/V2CaseInsensitive/duplicate
+--- PASS: TestOptionSets (0.00s)
+    --- PASS: TestOptionSets/V1Semantics/duplicate (0.00s)
+    --- PASS: TestOptionSets/V1Semantics/invalid_utf8 (0.00s)
+    --- PASS: TestOptionSets/V1Semantics/mixed_case (0.00s)
+    --- PASS: TestOptionSets/V1Semantics/unknown_member (0.00s)
+    --- PASS: TestOptionSets/V1SemanticsStrictText/duplicate (0.00s)
+    --- PASS: TestOptionSets/V1SemanticsStrictText/invalid_utf8 (0.00s)
+    --- PASS: TestOptionSets/V1SemanticsStrictText/mixed_case (0.00s)
+    --- PASS: TestOptionSets/V2Defaults/duplicate (0.00s)
+    --- PASS: TestOptionSets/V2Defaults/invalid_utf8 (0.00s)
+    --- PASS: TestOptionSets/V2Defaults/mixed_case (0.00s)
+    --- PASS: TestOptionSets/V2Defaults/unknown_member (0.00s)
+    --- PASS: TestOptionSets/V2Strict/unknown_member (0.00s)
+    --- PASS: TestOptionSets/V2Strict/mixed_case (0.00s)
+    --- PASS: TestOptionSets/V2CaseInsensitive/mixed_case (0.00s)
+    --- PASS: TestOptionSets/V2CaseInsensitive/duplicate (0.00s)
+=== RUN   TestV1ErrorSemanticsFlattenStrictErrors
+=== RUN   TestV1ErrorSemanticsFlattenStrictErrors/duplicate
+=== RUN   TestV1ErrorSemanticsFlattenStrictErrors/invalid_utf8
+--- PASS: TestV1ErrorSemanticsFlattenStrictErrors (0.00s)
+    --- PASS: TestV1ErrorSemanticsFlattenStrictErrors/duplicate (0.00s)
+    --- PASS: TestV1ErrorSemanticsFlattenStrictErrors/invalid_utf8 (0.00s)
+=== RUN   TestSemanticErrorTextIsDeliberatelyUnstable
+--- PASS: TestSemanticErrorTextIsDeliberatelyUnstable (0.00s)
+=== RUN   TestV1DecoderDisallowUnknownFieldsStillWorks
+=== RUN   TestV1DecoderDisallowUnknownFieldsStillWorks/v1_Decoder
+=== RUN   TestV1DecoderDisallowUnknownFieldsStillWorks/v2_with_v1_error_semantics
+--- PASS: TestV1DecoderDisallowUnknownFieldsStillWorks (0.00s)
+    --- PASS: TestV1DecoderDisallowUnknownFieldsStillWorks/v1_Decoder (0.00s)
+    --- PASS: TestV1DecoderDisallowUnknownFieldsStillWorks/v2_with_v1_error_semantics (0.00s)
+=== RUN   TestRedactRewritesTargets
+=== RUN   TestRedactRewritesTargets/scalar_at_depth_one
+=== RUN   TestRedactRewritesTargets/scalar_at_depth_three
+=== RUN   TestRedactRewritesTargets/number_becomes_a_string
+=== RUN   TestRedactRewritesTargets/whole_object_subtree
+=== RUN   TestRedactRewritesTargets/whole_array_subtree
+=== RUN   TestRedactRewritesTargets/array_element_by_index
+=== RUN   TestRedactRewritesTargets/member_name_containing_a_slash
+=== RUN   TestRedactRewritesTargets/member_name_containing_a_tilde
+=== RUN   TestRedactRewritesTargets/pointer_that_matches_nothing
+=== RUN   TestRedactRewritesTargets/several_targets_at_once
+=== RUN   TestRedactRewritesTargets/root_pointer_replaces_the_document
+=== RUN   TestRedactRewritesTargets/top-level_scalar_untouched
+--- PASS: TestRedactRewritesTargets (0.00s)
+    --- PASS: TestRedactRewritesTargets/scalar_at_depth_one (0.00s)
+    --- PASS: TestRedactRewritesTargets/scalar_at_depth_three (0.00s)
+    --- PASS: TestRedactRewritesTargets/number_becomes_a_string (0.00s)
+    --- PASS: TestRedactRewritesTargets/whole_object_subtree (0.00s)
+    --- PASS: TestRedactRewritesTargets/whole_array_subtree (0.00s)
+    --- PASS: TestRedactRewritesTargets/array_element_by_index (0.00s)
+    --- PASS: TestRedactRewritesTargets/member_name_containing_a_slash (0.00s)
+    --- PASS: TestRedactRewritesTargets/member_name_containing_a_tilde (0.00s)
+    --- PASS: TestRedactRewritesTargets/pointer_that_matches_nothing (0.00s)
+    --- PASS: TestRedactRewritesTargets/several_targets_at_once (0.00s)
+    --- PASS: TestRedactRewritesTargets/root_pointer_replaces_the_document (0.00s)
+    --- PASS: TestRedactRewritesTargets/top-level_scalar_untouched (0.00s)
+=== RUN   TestAppendPointerTokenMatchesStdlib
+=== RUN   TestAppendPointerTokenMatchesStdlib/|number
+=== RUN   TestAppendPointerTokenMatchesStdlib/|internal/trace-id
+=== RUN   TestAppendPointerTokenMatchesStdlib/|approx~value
+=== RUN   TestAppendPointerTokenMatchesStdlib/|~
+=== RUN   TestAppendPointerTokenMatchesStdlib/|/
+=== RUN   TestAppendPointerTokenMatchesStdlib/|~1
+=== RUN   TestAppendPointerTokenMatchesStdlib/|a/b~c/d
+=== RUN   TestAppendPointerTokenMatchesStdlib/|
+=== RUN   TestAppendPointerTokenMatchesStdlib/|0
+=== RUN   TestAppendPointerTokenMatchesStdlib/|member_with_spaces
+=== RUN   TestAppendPointerTokenMatchesStdlib/|Ünïcödé-näme
+=== RUN   TestAppendPointerTokenMatchesStdlib/|quote"inside
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|number
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|internal/trace-id
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|approx~value
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|~
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|/
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|~1
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|a/b~c/d
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|0
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|member_with_spaces
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|Ünïcödé-näme
+=== RUN   TestAppendPointerTokenMatchesStdlib//payment_method|quote"inside
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|number
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|internal/trace-id
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|approx~value
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|~
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|/
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|~1
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|a/b~c/d
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|0
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|member_with_spaces
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|Ünïcödé-näme
+=== RUN   TestAppendPointerTokenMatchesStdlib//line_items/7|quote"inside
+--- PASS: TestAppendPointerTokenMatchesStdlib (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|number (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|internal/trace-id (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|approx~value (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|~ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|/ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|~1 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|a/b~c/d (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/| (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|0 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|member_with_spaces (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|Ünïcödé-näme (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib/|quote"inside (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|number (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|internal/trace-id (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|approx~value (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|~ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|/ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|~1 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|a/b~c/d (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method| (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|0 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|member_with_spaces (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|Ünïcödé-näme (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//payment_method|quote"inside (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|number (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|internal/trace-id (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|approx~value (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|~ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|/ (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|~1 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|a/b~c/d (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7| (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|0 (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|member_with_spaces (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|Ünïcödé-näme (0.00s)
+    --- PASS: TestAppendPointerTokenMatchesStdlib//line_items/7|quote"inside (0.00s)
+=== RUN   TestRedactHandlesAStream
+--- PASS: TestRedactHandlesAStream (0.00s)
+=== RUN   TestRedactRejectsAnEmptyConfiguration
+--- PASS: TestRedactRejectsAnEmptyConfiguration (0.00s)
+=== RUN   TestRedactPropagatesSyntaxErrors
+=== RUN   TestRedactPropagatesSyntaxErrors/truncated_object
+=== RUN   TestRedactPropagatesSyntaxErrors/invalid_UTF-8_in_a_member_value
+=== RUN   TestRedactPropagatesSyntaxErrors/duplicate_member_name
+--- PASS: TestRedactPropagatesSyntaxErrors (0.00s)
+    --- PASS: TestRedactPropagatesSyntaxErrors/truncated_object (0.00s)
+    --- PASS: TestRedactPropagatesSyntaxErrors/invalid_UTF-8_in_a_member_value (0.00s)
+    --- PASS: TestRedactPropagatesSyntaxErrors/duplicate_member_name (0.00s)
+=== RUN   TestRedactPreservesWhatTheMapRoundTripDestroys
+=== RUN   TestRedactPreservesWhatTheMapRoundTripDestroys/both_redact_every_target
+=== RUN   TestRedactPreservesWhatTheMapRoundTripDestroys/member_order_is_preserved_only_by_streaming
+=== RUN   TestRedactPreservesWhatTheMapRoundTripDestroys/integers_above_2^53_survive_only_streaming
+=== RUN   TestRedactPreservesWhatTheMapRoundTripDestroys/both_outputs_are_valid_JSON
+--- PASS: TestRedactPreservesWhatTheMapRoundTripDestroys (0.00s)
+    --- PASS: TestRedactPreservesWhatTheMapRoundTripDestroys/both_redact_every_target (0.00s)
+    --- PASS: TestRedactPreservesWhatTheMapRoundTripDestroys/member_order_is_preserved_only_by_streaming (0.00s)
+    --- PASS: TestRedactPreservesWhatTheMapRoundTripDestroys/integers_above_2^53_survive_only_streaming (0.00s)
+    --- PASS: TestRedactPreservesWhatTheMapRoundTripDestroys/both_outputs_are_valid_JSON (0.00s)
+=== RUN   TestRedactedPayloadDecodes
+--- PASS: TestRedactedPayloadDecodes (0.00s)
+=== RUN   TestV1KeepsV1Semantics
+=== RUN   TestV1KeepsV1Semantics/duplicate_object_name
+=== RUN   TestV1KeepsV1Semantics/invalid_UTF-8_in_a_string
+=== RUN   TestV1KeepsV1Semantics/case-insensitive_name_match
+--- PASS: TestV1KeepsV1Semantics (0.00s)
+    --- PASS: TestV1KeepsV1Semantics/duplicate_object_name (0.00s)
+    --- PASS: TestV1KeepsV1Semantics/invalid_UTF-8_in_a_string (0.00s)
+    --- PASS: TestV1KeepsV1Semantics/case-insensitive_name_match (0.00s)
+=== RUN   TestV2RejectsAmbiguousInput
+=== RUN   TestV2RejectsAmbiguousInput/duplicate_object_name
+=== RUN   TestV2RejectsAmbiguousInput/invalid_UTF-8_in_a_string
+--- PASS: TestV2RejectsAmbiguousInput (0.00s)
+    --- PASS: TestV2RejectsAmbiguousInput/duplicate_object_name (0.00s)
+    --- PASS: TestV2RejectsAmbiguousInput/invalid_UTF-8_in_a_string (0.00s)
+=== RUN   TestV2RejectsInvalidUTF8OnEncode
+=== RUN   TestV2RejectsInvalidUTF8OnEncode/v1_substitutes
+=== RUN   TestV2RejectsInvalidUTF8OnEncode/v2_refuses
+--- PASS: TestV2RejectsInvalidUTF8OnEncode (0.00s)
+    --- PASS: TestV2RejectsInvalidUTF8OnEncode/v1_substitutes (0.00s)
+    --- PASS: TestV2RejectsInvalidUTF8OnEncode/v2_refuses (0.00s)
+=== RUN   TestV1OutputIsByteIdenticalForValidInput
+=== RUN   TestV1OutputIsByteIdenticalForValidInput/plain_ascii
+=== RUN   TestV1OutputIsByteIdenticalForValidInput/html_sensitive
+=== RUN   TestV1OutputIsByteIdenticalForValidInput/non_ascii
+=== RUN   TestV1OutputIsByteIdenticalForValidInput/control_characters
+--- PASS: TestV1OutputIsByteIdenticalForValidInput (0.00s)
+    --- PASS: TestV1OutputIsByteIdenticalForValidInput/plain_ascii (0.00s)
+    --- PASS: TestV1OutputIsByteIdenticalForValidInput/html_sensitive (0.00s)
+    --- PASS: TestV1OutputIsByteIdenticalForValidInput/non_ascii (0.00s)
+    --- PASS: TestV1OutputIsByteIdenticalForValidInput/control_characters (0.00s)
+=== RUN   TestReplacementCharacterEscapingDiffers
+--- PASS: TestReplacementCharacterEscapingDiffers (0.00s)
+PASS
+ok  	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2	(cached)
+?   	github.com/asahasrabuddhe/go-1-27-bench/02-json-v2/cmd/jsonsemantics	[no test files]
