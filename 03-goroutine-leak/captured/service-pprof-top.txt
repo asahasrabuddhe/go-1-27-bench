@@ -1,0 +1,13 @@
+Fetching profile over HTTP from http://localhost:6060/debug/pprof/goroutineleak
+File: leakservice
+Type: goroutineleak
+Time: 2026-08-13 18:49:35 IST
+Showing nodes accounting for 2, 100% of 2 total
+Showing top 6 nodes out of 7
+      flat  flat%   sum%        cum   cum%
+         2   100%   100%          2   100%  runtime.gopark
+         0     0%   100%          1 50.00%  github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func1
+         0     0%   100%          1 50.00%  github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/service.SeedLeak.func2
+         0     0%   100%          1 50.00%  runtime.chanrecv
+         0     0%   100%          1 50.00%  runtime.chanrecv1
+         0     0%   100%          1 50.00%  runtime.chansend

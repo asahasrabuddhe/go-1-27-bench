@@ -1,0 +1,4 @@
+goroutineleak profile: total 7
+7 @ 0x102ec8fc8 0x102e633c4 0x102e62fd8 0x102f23470 0x102ecf314
+#	0x102f2346f	github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1+0x6f	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56
+

@@ -1,0 +1,51 @@
+goroutine 1 [running]:
+runtime/pprof.writeGoroutineStacks({0x10312a350, 0x6af521fb0030})
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:816 +0x6c
+runtime/pprof.writeGoroutineLeak({0x10312a350, 0x6af521fb0030}, 0x2)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:803 +0xe0
+runtime/pprof.(*Profile).WriteTo(0xee6b280?, {0x10312a350?, 0x6af521fb0030?}, 0x0?)
+	/Users/ajitem/sdk/go1.27rc1/src/runtime/pprof/pprof.go:405 +0x144
+main.main()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/cmd/leakfixture/main.go:111 +0x3b0
+
+goroutine 8 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 9 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 10 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 11 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 12 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 13 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
+
+goroutine 14 [chan send (leaked)]:
+github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run.func1()
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:56 +0x70
+created by github.com/asahasrabuddhe/go-1-27-bench/03-goroutine-leak/leaks.(*Pipeline).Run in goroutine 7
+	/Users/ajitem/go-1-27-bench-wt/03-goroutine-leak/03-goroutine-leak/leaks/pipeline.go:54 +0x64
